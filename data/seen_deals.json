@@ -25540,5 +25540,29 @@
       "has_promo_code",
       "agent_reject"
     ]
+  },
+  "457d5403b9c297cb": {
+    "title": "How to Get a Free Claude API in 2026 (8 Verified Ways) - GamsGo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zcllhUjhwWjRLWkFyZlhvVHB1eEZXa0ZocGxiRnFCWVowMUhpalZLd0tJN2l1dHJFZzBZWjgtX2Z5U1BSaFZwNDA4U3F0amNVOEdXODNLRkU0QQ?oc=5",
+    "source": "google_news",
+    "provider": "Anthropic",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-08-19T08:02:26+00:00",
+    "first_alerted_at": "2026-12-06T21:40:52.378414+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_api_endpoints",
+      "agent_reject"
+    ]
   }
 }
