@@ -25418,5 +25418,30 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "d7bbe4a7d861b4a3": {
+    "title": "Show HN: I have $200 Claude API credits",
+    "url": "https://www.5year.art/wall/",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-06T08:28:11+00:00",
+    "first_alerted_at": "2026-12-06T09:20:43.689592+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$200",
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
