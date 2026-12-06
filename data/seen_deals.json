@@ -25393,5 +25393,30 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "f3376f68cf3ca5fe": {
+    "title": "Show HN: VisualCI – Open-source visual review for screenshots and PDFs",
+    "url": "https://visualci.com/",
+    "source": "hacker_news",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-06T05:53:03+00:00",
+    "first_alerted_at": "2026-12-06T06:57:36.443275+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "VisualCI: free 25,000 credits/month for visual snapshot testing",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$29",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
