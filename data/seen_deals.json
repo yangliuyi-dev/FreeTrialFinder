@@ -25515,5 +25515,30 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "6ffa9575302c3b39": {
+    "title": "Show HN: I built my wife a way to deploy Claude Code sites her clients can edit",
+    "url": "https://heyweb.ai/",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 50,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-06T13:40:00+00:00",
+    "first_alerted_at": "2026-12-06T14:41:55.812712+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_credits_tokens",
+      "has_promo_code",
+      "agent_reject"
+    ]
   }
 }
