@@ -25443,5 +25443,77 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "d10fec57ba3fa99b": {
+    "title": "OpenCode Zen: MiMo-V2.6-Flash Free Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/mimo-v2-6-flash-free/",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-06T13:33:28.145509+00:00",
+    "first_alerted_at": "2026-12-06T13:34:16.291318+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OpenCode Zen: free MiMo-V2.6-Flash API, 200K context",
+    "why": "It is a $0 OpenAI-compatible endpoint with a 200K context window you can point any SDK or coding agent at, with no credit card mentioned.",
+    "action": "Sign up for an OpenCode Zen account and create an API key. Set your client base URL to `https://opencode.ai/zen/v1` and the model to `mimo-v2.6-flash-free`. Expect free-tier rate limits; check the provider page for the current quota.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier, $0 per 1M input and output to",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "50e1d3fa75e284b7": {
+    "title": "OpenCode Zen: DeepSeek V4.1 Flash Free Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/deepseek-v4-1-flash-free/",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-06T13:33:28.145561+00:00",
+    "first_alerted_at": "2026-12-06T13:34:16.312727+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OpenCode Zen: DeepSeek V4.1 Flash free API, 200K context",
+    "why": "It is a $0-per-token DeepSeek model on an OpenAI-compatible endpoint, so you can point existing SDKs or coding agents at it without spending anything.",
+    "action": "Sign up for an OpenCode Zen account and create an API key. Set your client base URL to `https://opencode.ai/zen/v1` and the model to `deepseek-v4.1-flash-free`. Expect free-tier rate limits; check the provider page for quota details.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier, $0 per 1M tokens, 200K contex",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "aff092658d6cada5": {
+    "title": "OpenCode Zen: Iceman Free Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/iceman-free/",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-06T13:33:28.145619+00:00",
+    "first_alerted_at": "2026-12-06T13:34:16.334046+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OpenCode Zen: Iceman Free model, free API, 262K context",
+    "why": "It is a zero-cost, OpenAI-compatible endpoint with a 262K context window you can point any SDK or coding agent at today.",
+    "action": "Sign up for an OpenCode Zen account and create an API key. Set your client base URL to `https://opencode.ai/zen/v1` and the model to `iceman-free`. Expect free-tier rate limits; vision and tool calling are not confirmed.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier, $0 per 1M input and output to",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
