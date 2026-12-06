@@ -25345,5 +25345,53 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "3e845326c9958983": {
+    "title": "NVIDIA NIM: nvidia/nemotron-3.5-embed-1b Free API / Developer Tier",
+    "url": "https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-5-embed-1b/",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-06T04:56:17.788779+00:00",
+    "first_alerted_at": "2026-12-06T04:56:28.392119+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "NVIDIA NIM: free API tier for nemotron-3.5-embed-1b embeddings",
+    "why": "A free, OpenAI-compatible embedding endpoint with a 131K context window is a cheap way to add retrieval or clustering to your own code without paying per token.",
+    "action": "Create an NVIDIA NIM account and generate an API key. Point your OpenAI SDK at base URL `https://integrate.api.nvidia.com/v1` with model id `nvidia/nemotron-3.5-embed-1b`. Keep requests under the listed `40 RPM` free-tier limit and check your dashboard for per-account quotas.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, up to 40 RPM",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "147427f7d320dadc": {
+    "title": "OpenAI, Amazon Expand AI Partnership With Cyber Models and $25 Million in AWS Credits: Greg Brockman Hails Faster Growth on Bedrock Than Any Other Provider - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMURMaFc3cWViOExvcko4c1hfS2dQTzJnajJvdWs4TWlKenlVbEJyMmxvRDctZV9RWDBMYjdBZHNLb3doMGowMTR6cXI4RG5JbVhHQ1JtVzFNV3JCMzdmZlk2S2xQbFVRUUM3V1c0NXRocHpob09qdHJfcVFQdUh0cmxWV1FDTlBhLWdwaDBTMGJ3RHp6VnZpcjRFelpfMWtN?oc=5",
+    "source": "google_news",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-03T18:30:08+00:00",
+    "first_alerted_at": "2026-12-06T04:56:28.408772+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$25",
+    "reasons": [
+      "mentions_openai",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
