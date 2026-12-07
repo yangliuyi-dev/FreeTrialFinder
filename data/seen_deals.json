@@ -25588,5 +25588,29 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "689ccf9f1ab1c46c": {
+    "title": "Google Colab Credits Included in Google AI Ultra Aren't Usable",
+    "url": "https://www.reddit.com/r/GoogleColab/comments/1y86fb7/even_l4_is_unavailable/",
+    "source": "hacker_news",
+    "provider": "Google",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-07T00:45:56+00:00",
+    "first_alerted_at": "2026-12-07T00:50:36.299310+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_google",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
