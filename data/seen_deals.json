@@ -25612,5 +25612,30 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "7c5461174a31cb84": {
+    "title": "Tinsel Alpha Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/stealth-tinsel-alpha/",
+    "source": "github_curated",
+    "provider": "OpenRouter",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-07T14:30:04.997455+00:00",
+    "first_alerted_at": "2026-12-07T14:30:33.178493+00:00",
+    "route": "now",
+    "sent_at": "2026-12-07T14:30:33.178493+00:00",
+    "verified": true,
+    "headline": "OpenRouter: free Tinsel Alpha API, 1M context, 200 req/day",
+    "why": "A new free multimodal reasoning model on OpenRouter with a 1M context window and tool calling, callable with your existing OpenRouter key.",
+    "action": "Create or reuse an OpenRouter API key at `https://openrouter.ai/keys`. Point your OpenAI-compatible client at base URL `https://openrouter.ai/api/v1` and model ID `stealth/tinsel-alpha`. Keep usage under the free-tier limit of 200 requests/day.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API access, 200 requests/day",
+    "reasons": [
+      "mentions_openrouter",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_keep"
+    ]
   }
 }
