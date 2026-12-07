@@ -25637,5 +25637,30 @@
       "mentions_credits_tokens",
       "agent_keep"
     ]
+  },
+  "836ebb9aa607a5d8": {
+    "title": "API credits benefit for eligible ChatGPT subscriptions",
+    "url": "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+    "source": "hacker_news",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-07T16:15:53+00:00",
+    "first_alerted_at": "2026-12-07T16:57:42.274956+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "OpenAI: API credits only for paid ChatGPT Pro/Business plans",
+    "why": "The credits are gated behind a $100+/month ChatGPT subscription, so there is nothing free to claim.",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_openai",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
