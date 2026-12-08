@@ -25686,5 +25686,29 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "1508f79e7b2d9b27": {
+    "title": "OpenRouter State of AI 2026: 3.1 Quadrillion Tokens Read - explainx.ai",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN0pGbW5uaE5lOWxmYlVUTDJ2NC1iRXNfTVNmY2hndVBwR01yY3JBVW1mQllPb0Zvb2NkTnNwVUpOM1p6OHB3SXc1NWRUUkhhdE5WT1k2OThValVya1R0NUt6V25jS0hCU2c0OHdmWFNSUURydldFQXI1cG5LWjZjZjBVMDhtWUI4YnFGVjJOSmhLSGpUYUxXdUd1VTJ3bXRVbXhPR09CaU1RbVAxdGVSbk9rbnRHU0liZ2w3bjh2LU56YlljN00wbkpn?oc=5",
+    "source": "google_news",
+    "provider": "OpenRouter",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-08T00:00:00+00:00",
+    "first_alerted_at": "2026-12-08T19:31:40.528988+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_openrouter",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
