@@ -25710,5 +25710,54 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "b6eaade1ee1f0d96": {
+    "title": "Show HN: CoMemor- Stop coding agents from re-debugging the same repo errors",
+    "url": "https://comemor.tech/",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-09T04:54:12+00:00",
+    "first_alerted_at": "2026-12-09T06:04:58.914467+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_ide_tools",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
+  },
+  "ee5ed51a2438a634": {
+    "title": "OpenRouter: Agents Used 76% of Its 790T Tokens in October - FourWeekMBA",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUlp3Z3NKaFpZTy1XM2RjLWFhd05wbG5oVmdpMDZTYVY4Nm1jd3VHMWFMQW9LTHNfMWc4Y0ptRkdpNXFxMmowVzJCVTllNXlOaVExOFFKZjlBYWh6aXlBWHRlMENZd0VUUi0tQm1NTzN0OGFOUzFrb1lXLVNremNjLXF3STdiNm9CLXpN?oc=5",
+    "source": "google_news",
+    "provider": "OpenRouter",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-11-07T08:00:00+00:00",
+    "first_alerted_at": "2026-12-09T06:04:58.932712+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_openrouter",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
