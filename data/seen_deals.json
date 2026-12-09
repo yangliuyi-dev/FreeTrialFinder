@@ -25759,5 +25759,54 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "3138b2b6345fa68c": {
+    "title": "Recursive: Flint 1.1 (free) Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/recursive-flint-v1.1/",
+    "source": "github_curated",
+    "provider": "OpenRouter",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-09T17:56:15.528733+00:00",
+    "first_alerted_at": "2026-12-09T17:56:31.071409+00:00",
+    "route": "now",
+    "sent_at": "2026-12-09T17:56:31.071409+00:00",
+    "verified": true,
+    "headline": "OpenRouter: free Recursive Flint 1.1 API, 200 requests a day",
+    "why": "A newly listed free model on your priority gateway, callable from any OpenAI-style SDK with a 262K context window and tool calling.",
+    "action": "Sign in at `openrouter.ai` and create a key at `openrouter.ai/keys`. Point your client at base URL `https://openrouter.ai/api/v1` with model ID `recursive/flint-v1.1:free`. Keep usage under the free-tier cap of 200 requests/day.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 200 requests/day, 262K co",
+    "reasons": [
+      "mentions_openrouter",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_keep"
+    ]
+  },
+  "5a6bb6cdf6084d62": {
+    "title": "OpenCode Zen: Muse Ember 1.1 Free Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/muse-ember-1-1-free/",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-09T17:56:15.527176+00:00",
+    "first_alerted_at": "2026-12-09T17:56:31.084830+00:00",
+    "route": "digest",
+    "sent_at": "2026-12-09T17:56:31.324113+00:00",
+    "verified": true,
+    "headline": "OpenCode Zen: free Muse Ember 1.1 API, 1M context",
+    "why": "A zero-cost, OpenAI-compatible endpoint with a 1M-token context is a cheap way to run long-context jobs from your own code.",
+    "action": "Sign up for an OpenCode Zen account and create an API key. Point your OpenAI SDK client at base URL `https://opencode.ai/zen/v1` and use model ID `muse-ember-1.1-free`. Expect free-tier rate limits; check the provider page for quota details.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, $0 per 1M input and outpu",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
