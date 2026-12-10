@@ -25832,5 +25832,29 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "d8ed53d6de1997ec": {
+    "title": "OpenAI and AWS expand their cybersecurity partnership with Bedrock models and credits - NeoTeo",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTNNeGZyVmlSN0lfWjJNbS16MHJSc285MDVlaFdpRHNWdFFqZ25sbWtJX0NoQU1vQmppZFkySFZJTWd1M3Q1ZzdRejJWX2otQ1JrMjN3Vk16TzZiR2F0Szc2eDNjSTFIbW5yTUlTOXhuUFEzZ2Vadlp6MU1CSzVJck1WeTZsVWRMaGxvckJWVGRPNzAyTFdQa3hJWGtPZWktcFFoTFBmNl91c0RZODFBcw?oc=5",
+    "source": "google_news",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-02T06:42:30+00:00",
+    "first_alerted_at": "2026-12-10T02:47:10.225600+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_openai",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
