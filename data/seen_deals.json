@@ -25856,5 +25856,29 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "51e4a71e95710fb0": {
+    "title": "Theory Ventures announces an RTX 5090 and $5K in OpenAI credits for its AI agent Bake Off - Digg",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GY09pc2lKNXk2VDk0RWV5aEZVSG1hd080bU92bHk3WDFJeGprT2NYUllXNUltMTFOaW5BUzM5dTNCQQ?oc=5",
+    "source": "google_news",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-10T07:12:30+00:00",
+    "first_alerted_at": "2026-12-10T09:05:40.926062+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$5",
+    "reasons": [
+      "mentions_openai",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
