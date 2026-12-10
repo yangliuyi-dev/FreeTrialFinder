@@ -25930,5 +25930,30 @@
       "mentions_credits_tokens",
       "agent_keep"
     ]
+  },
+  "d719cd04e4aa25ee": {
+    "title": "Show HN: Webrail - Compile websites into 0.2s HTTP calls for AI agents",
+    "url": "https://webrail.dev/",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-10T14:33:36+00:00",
+    "first_alerted_at": "2026-12-10T17:03:17.099577+00:00",
+    "route": "digest",
+    "sent_at": "2026-12-10T17:03:17.316045+00:00",
+    "verified": true,
+    "headline": "Webrail: free API key, 5,000 calls a month for agent web access",
+    "why": "It gives your coding agents direct-HTTP access to 1,070 sites through an MCP server or SDK, cutting browser round-trips and token spend on repeat fetches.",
+    "action": "Run `npx -y webrail init` to provision a free API key and auto-wire Claude Code, Cursor and Codex. Or add the MCP server manually with `claude mcp add webrail -- npx -y webrail mcp`. For remote hosts, point at `https://api.webrail.dev/mcp` and send the key as a Bearer token. Free plan covers 5,000 c",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "5,000 free calls a month",
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_keep"
+    ]
   }
 }
