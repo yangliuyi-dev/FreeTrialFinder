@@ -25955,5 +25955,54 @@
       "mentions_credits_tokens",
       "agent_keep"
     ]
+  },
+  "b26d0fdd72711969": {
+    "title": "Meta: Muse Ember 1.1 (free) Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/meta-muse-ember-1.1/",
+    "source": "github_curated",
+    "provider": "OpenRouter",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-10T18:50:27.179153+00:00",
+    "first_alerted_at": "2026-12-10T18:50:48.345421+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OpenRouter: Meta Muse Ember 1.1 free tier, 200 requests a day",
+    "why": "A 1M-context model with tool calling and JSON mode on a free OpenRouter tier is a cheap fallback for agent and extraction workloads.",
+    "action": "Create or reuse an OpenRouter key at `openrouter.ai/keys`. Point your client at base URL `https://openrouter.ai/api/v1` and model ID `meta/muse-ember-1.1:free`. Keep usage under the listed `200 req/day` free-tier limit and expect 429s beyond it.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 200 requests/day",
+    "reasons": [
+      "mentions_openrouter",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_keep"
+    ]
+  },
+  "410c39a1af9880ef": {
+    "title": "OpenCode Zen: Flint 1.1 Free Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/flint-v1-1-free/",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-10T18:50:27.177667+00:00",
+    "first_alerted_at": "2026-12-10T18:50:48.358921+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OpenCode Zen: Flint 1.1 Free, free OpenAI-compatible API",
+    "why": "A 262K-context model you can call from any OpenAI-style SDK at $0 per token, useful as a free fallback or long-context worker.",
+    "action": "Sign up at `opencode.ai/zen` and create an API key. Point your client at base URL `https://opencode.ai/zen/v1` with model ID `flint-v1.1-free`. Expect free-tier rate limits; vision and tool calling are not confirmed.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, $0 per 1M tokens, 262K co",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
