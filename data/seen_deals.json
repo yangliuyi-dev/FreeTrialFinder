@@ -26004,5 +26004,29 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "58ce47753ae243a5": {
+    "title": "OpenRouter vs Direct API: Enterprise Guide (2026) - explainx.ai",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlJjV3lRS0xxak9Hamx3Q1doNW9HN0N6cFU4TGJiMFR3LV9ZWjJrWHkyc2xRYUw0eEJuUktLZ3k1cTNFQXRFZDV5SE04MU9pMFh3X0tqTEpjNnRGSUdFRWRIUGlWTEN5TjZUd2FNMEl6MGlwSm9HaEpsbFYxdXJyUw?oc=5",
+    "source": "google_news",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-08-21T07:00:00+00:00",
+    "first_alerted_at": "2026-12-10T23:06:46.967583+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_openrouter",
+      "mentions_api_endpoints",
+      "agent_reject"
+    ]
   }
 }
