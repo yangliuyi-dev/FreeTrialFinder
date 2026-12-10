@@ -25905,5 +25905,30 @@
       "has_promo_code",
       "agent_reject"
     ]
+  },
+  "e662ad7d8b1dbe7b": {
+    "title": "Show HN: Webrail – AI agents browsing without a browser (direct HTTP)",
+    "url": "https://webrail.dev/",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-10T14:33:36+00:00",
+    "first_alerted_at": "2026-12-10T15:18:00.077293+00:00",
+    "route": "now",
+    "sent_at": "2026-12-10T15:18:00.077293+00:00",
+    "verified": true,
+    "headline": "Webrail: free API key, 5,000 agent calls a month",
+    "why": "It gives your coding agent a direct-HTTP browsing tool with a free key and no card, so agent web tasks cost far fewer tokens than driving a browser.",
+    "action": "Run `npx -y webrail init` to provision the free API key and auto-connect Claude Code, Cursor and Codex. Or add the MCP server manually with `claude mcp add webrail -- npx -y webrail mcp`. For remote hosts, point at `https://api.webrail.dev/mcp` and send the key as a Bearer token. Free tier is 5,000 ",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "5,000 calls/month free tier",
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_keep"
+    ]
   }
 }
