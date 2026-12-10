@@ -25880,5 +25880,30 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "24439c20e97d8592": {
+    "title": "AI coding tools' co-author lines credit random GitHub users",
+    "url": "https://news.ycombinator.com/item?id=50837099",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 50,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-10T12:09:24+00:00",
+    "first_alerted_at": "2026-12-10T13:02:46.353340+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_credits_tokens",
+      "has_promo_code",
+      "agent_reject"
+    ]
   }
 }
