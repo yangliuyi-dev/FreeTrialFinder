@@ -26028,5 +26028,53 @@
       "mentions_api_endpoints",
       "agent_reject"
     ]
+  },
+  "8c74ecbf33a8accf": {
+    "title": "Anthropic Begins Expiring New Claude Usage Credits - Wisevoter",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS01OSzZrNHpES2dhT1RNeUJuQmhDY0I2eGI2ZWVxMFlFbllPbDBiOTFGNUJDQmtsLTlyaXVLbmZOTFFVdkh4Z1Y4YXJrelF3elVDMGtZVzA3YU5EYXE5Mm9WNW05cEdCOENFdk1IQ0ZPYnVsdUd1Tkp2SW1CUW1aR1pR?oc=5",
+    "source": "google_news",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-07T16:07:00+00:00",
+    "first_alerted_at": "2026-12-11T02:43:34.524458+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
+  },
+  "1d676fee965c66c1": {
+    "title": "OpenRouter Allocates Nearly 80% of Tokens to Agents - Brief IA",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1RyWC1YOTNCMVBrVkI2QTFqSFpTQTl0Yk5HSjBJZXdBWGZfR2gyQWtFS1ZmeUttYk5SejVBY3k3RWVSbXZuZFVKb1liMVJuTDhhNGVuZ0Jtd20wSEJOaHFGdmdhdHZxXzlxVVRNc2tYeDBBZ0xoM2RXMmh6Q19jTFhmYmR0a0hHQ0plOQ?oc=5",
+    "source": "google_news",
+    "provider": "OpenRouter",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-09T14:13:12+00:00",
+    "first_alerted_at": "2026-12-11T02:43:34.540407+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_openrouter",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
