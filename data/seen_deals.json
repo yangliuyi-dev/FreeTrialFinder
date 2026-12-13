@@ -26101,5 +26101,30 @@
       "mentions_credits_tokens",
       "ai_unavailable"
     ]
+  },
+  "a0c91473ee395f7c": {
+    "title": "OpenAI launches effort to invest $1 million of API credits for developers from middle and low-income countries - The Hindu",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOWFdkVEZJNXdWT3VqbGRZR2w2eTRvX1h6SThqeVBQam9ROGtKQmNNU092M1FGckhLWmYzWkpVRm9pRkhJX093UXZ3VjBqa09lUnFEWC1zSDg2V0ZKc1l2OUgzd1RrMGEyWXlLdGdRSTYtRlU1RVA5YWxpd29zTkh3a3ppdzNMQmtfZ1BHMC00TWlRWkpxeS0yMlVjblRLdWRMejY5dlA1TzNtSVN4eEduQUdRV01kZUZVbl84VXdtSy1Qb1J4aFVSbF9sWjZMMUVyOEliWnhMUHdfeHdLNWpvWFpxT3FYTThoay1DVnhRblNkTTY1cFc5VXFJUy1WQ1QyTXJ3SQ?oc=5",
+    "source": "google_news",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2024-09-25T07:00:00+00:00",
+    "first_alerted_at": "2026-12-13T14:28:55.062406+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$1",
+    "reasons": [
+      "mentions_openai",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "ai_unavailable"
+    ]
   }
 }
