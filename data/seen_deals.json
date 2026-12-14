@@ -26126,5 +26126,30 @@
       "mentions_credits_tokens",
       "ai_unavailable"
     ]
+  },
+  "80e23162c214a312": {
+    "title": "OpenAI Offers YC Startups $2M in API Credits for Equity - AI Weekly",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONVR1aVBheEFhaXFwTGZBNU9lT3ltNV9uVEdVQjZ1c04tVUczMXR0am9IemFMQkpvZkhnc2Z0N3I4WUE2YjZGcjlzSXdicldFSGJDYnZnWnFKUExKUnY4WlNDREdSZUlmRzZkRlNlTWdJRFQtb2s0Y3pZZVR3Smc2MDllWXYtMTJv?oc=5",
+    "source": "google_news",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-05-20T07:00:00+00:00",
+    "first_alerted_at": "2026-12-14T07:30:29.689912+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$2",
+    "reasons": [
+      "mentions_openai",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "ai_unavailable"
+    ]
   }
 }
