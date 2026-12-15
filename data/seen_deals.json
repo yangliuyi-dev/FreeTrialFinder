@@ -26151,5 +26151,29 @@
       "mentions_credits_tokens",
       "ai_unavailable"
     ]
+  },
+  "e999d37df800f691": {
+    "title": "Anthropic AI for Science: 20 Partners Get Claude Credits - explainx.ai",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbjJiRGlJendVWV82TWxJbWJfa3RsYzU5VDlOR2JOR2pvUlhNU2dEbUJKakFvRVYwX2pxQ1QxY0Z2dlFMMHJRVUd0N1ZwUGRBZlJaeWI3SjdfLWQzb29NdnIyMzBua0xhRlBOb2tvZ0t2OWY4WFpJUi1fdXdkTzljeGQtMTZsNkt5SzJnekFkSHR3d05IbEhCQUVkVHVyaWVEVmJEVUJLZW8?oc=5",
+    "source": "google_news",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-10-28T07:00:00+00:00",
+    "first_alerted_at": "2026-12-15T06:15:52.294273+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_credits_tokens",
+      "ai_unavailable"
+    ]
   }
 }
