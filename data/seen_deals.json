@@ -26175,5 +26175,30 @@
       "mentions_credits_tokens",
       "ai_unavailable"
     ]
+  },
+  "4beeaf3acf755a0e": {
+    "title": "Use Claude API credits with Vercel AI Gateway - Vercel",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hbkg1ZnRJWFJCMG93Zm1vQjc0dFJRLWhkRHN1ZGtvSnNBa2d5WF9wbjNTMm1KQnJwSVZERUlqRlhVNHp5RUZkdHpJVmludm1nanhXaFpjVUIxbnVGSTBz?oc=5",
+    "source": "google_news",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-10-29T07:00:00+00:00",
+    "first_alerted_at": "2026-12-15T16:01:05.750929+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "ai_unavailable"
+    ]
   }
 }
