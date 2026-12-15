@@ -26224,5 +26224,29 @@
       "mentions_credits_tokens",
       "ai_unavailable"
     ]
+  },
+  "8252da65961f7f6d": {
+    "title": "OpenAI, Amazon expand AI partnership with cyber models and $25m credits - scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUlhuMG5NeVlmU09EbmtIMWhoMG02NzNuLXY2MkdsLV9XV0kwME5HX1Z0TFFlRU51TEJMcmZZS3dXME41MVgtVVZiODlVd295QmNTUzRRR0NubzRrbmV3QTFLSWhPM2hEZGhBdDFyMTlxemRxT1hkREZyQzc2TGZsUWk1Wko3WE5RNWJLYWUyc1h1SEQxRzJzcW9NU2xCRkNuOFBVWGU0aHVtcERxcWtVa3Vham1JZjJM?oc=5",
+    "source": "google_news",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-02T08:00:00+00:00",
+    "first_alerted_at": "2026-12-15T23:44:17.845915+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$25",
+    "reasons": [
+      "mentions_openai",
+      "mentions_credits_tokens",
+      "ai_unavailable"
+    ]
   }
 }
