@@ -26248,5 +26248,30 @@
       "mentions_credits_tokens",
       "ai_unavailable"
     ]
+  },
+  "85b062d25a18a2c6": {
+    "title": "Use ChatGPT API credits with Vercel AI Gateway - Vercel",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aUWl5UEVPcWktb0c0ZktWTVlFeXZGbmRnd0FXcVYwd0xibm5Sd01OMll1MzBpU2FnWVVFa3ZESUpEcTJjOHZGekVUNlJtYmF0N3otQ2h4LUU5NXJVcFFmbw?oc=5",
+    "source": "google_news",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-10-29T07:00:00+00:00",
+    "first_alerted_at": "2026-12-16T10:41:01.352649+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_openai",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "ai_unavailable"
+    ]
   }
 }
