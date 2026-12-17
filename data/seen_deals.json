@@ -26273,5 +26273,30 @@
       "mentions_credits_tokens",
       "ai_unavailable"
     ]
+  },
+  "45ff86b682d40d84": {
+    "title": "Ask HN: Should I switch Cursor plans?",
+    "url": "https://news.ycombinator.com/item?id=50881090",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-13T20:53:42+00:00",
+    "first_alerted_at": "2026-12-17T03:32:16.130515+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$200",
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_ide_tools",
+      "mentions_credits_tokens",
+      "ai_unavailable"
+    ]
   }
 }
