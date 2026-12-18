@@ -26396,5 +26396,30 @@
       "has_promo_code",
       "ai_unavailable"
     ]
+  },
+  "715c76b2793bc0b4": {
+    "title": "Show HN: Tandem, an editor where Claude Code edits your local files with you",
+    "url": "https://github.com/bloknayrb/tandem",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-15T14:30:01+00:00",
+    "first_alerted_at": "2026-12-18T17:03:40.524754+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": "EDITS",
+    "estimated_value": "14 days",
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_promo_or_trial",
+      "has_promo_code",
+      "ai_unavailable"
+    ]
   }
 }
