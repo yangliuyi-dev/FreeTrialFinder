@@ -26371,5 +26371,30 @@
       "mentions_credits_tokens",
       "ai_unavailable"
     ]
+  },
+  "9b3bc92d76c2db9f": {
+    "title": "Show HN: Agent Watch by Verity [video]",
+    "url": "https://www.youtube.com/watch?v=C06bkOuUMm8",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 50,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-15T11:55:18+00:00",
+    "first_alerted_at": "2026-12-18T12:10:14.940892+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": "TRIED",
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_credits_tokens",
+      "has_promo_code",
+      "ai_unavailable"
+    ]
   }
 }
