@@ -26346,5 +26346,30 @@
       "mentions_credits_tokens",
       "ai_unavailable"
     ]
+  },
+  "ded01652f8169647": {
+    "title": "Sea and OpenAI bring Codex hackathon to Malaysia, awarding US$50,000 in API credits - Tech Critter",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxbWJFaXFxODlka2RMR1I1UEJVOGk0cEgwalJ2TFA1bWFfNmtGaDdwVmIxeWJCYmxFOHRzUWV0NzdIQTV2ODNHTlA4eWx3Rmtweklja1gzQk9XWnlpNjVCNWtIMVFYUXdlbVNFanp1VVBsSzZzWGFFTmJCaS0?oc=5",
+    "source": "google_news",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-15T11:00:34+00:00",
+    "first_alerted_at": "2026-12-18T11:29:37.606514+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$50,000",
+    "reasons": [
+      "mentions_openai",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "ai_unavailable"
+    ]
   }
 }
