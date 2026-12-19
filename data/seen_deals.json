@@ -26421,5 +26421,30 @@
       "has_promo_code",
       "ai_unavailable"
     ]
+  },
+  "ede0aca2ddb6e4d6": {
+    "title": "Ask HN: is there a way to resume codex review from Claude code?",
+    "url": "https://news.ycombinator.com/item?id=50913300",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 50,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-16T01:03:48+00:00",
+    "first_alerted_at": "2026-12-19T01:45:37.912824+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": "COMPLEXITY",
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_credits_tokens",
+      "has_promo_code",
+      "ai_unavailable"
+    ]
   }
 }
