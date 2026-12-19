@@ -26446,5 +26446,29 @@
       "has_promo_code",
       "ai_unavailable"
     ]
+  },
+  "7ff60b9bf33dd8f0": {
+    "title": "OmniRoute Review: 1.6B Free Tokens for Claude Code? Not",
+    "url": "https://pawelmiech.com/ai/claude-code/llm/fact-check/2026/12/15/omniroute-1-6-billion-free-tokens.html",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-16T11:21:07+00:00",
+    "first_alerted_at": "2026-12-19T11:26:53.718955+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_credits_tokens",
+      "ai_unavailable"
+    ]
   }
 }
