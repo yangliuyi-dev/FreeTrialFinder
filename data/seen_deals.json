@@ -26544,5 +26544,29 @@
       "has_promo_code",
       "ai_unavailable"
     ]
+  },
+  "7557941c76202c09": {
+    "title": "Claude Startups Credits Paused: What Founders Keep (2026) - explainx.ai",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVJHVUJMMTVpcHBFekszUmJ2aVpDZ1RzdGYxVkFzd0IxcXYxcFFDaUQ1T29USi1ybWRtSVFJOThRZUJHREU5S0JMSm1vZWYxNVkwajhhbi1hX0FFZm90UHlGN0duV0FDU1l4c1Vib3FOaTlGT2l3bElBSzdRZFlFb1lBVXgySm42VkZQOFJ6YVBhRi1ZbXJTc3lYeGphdw?oc=5",
+    "source": "google_news",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-10-09T07:00:00+00:00",
+    "first_alerted_at": "2026-12-20T19:14:36.323703+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_credits_tokens",
+      "ai_unavailable"
+    ]
   }
 }
