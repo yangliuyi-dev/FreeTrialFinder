@@ -26518,5 +26518,31 @@
       "mentions_credits_tokens",
       "ai_unavailable"
     ]
+  },
+  "427fcf4cb727244c": {
+    "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+    "url": "https://www.impulselabs.ai/",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 75,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2026-12-17T15:08:05+00:00",
+    "first_alerted_at": "2026-12-20T15:29:20.965842+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": "PART",
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "has_promo_code",
+      "ai_unavailable"
+    ]
   }
 }
