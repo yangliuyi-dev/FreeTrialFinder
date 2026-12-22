@@ -26912,5 +26912,30 @@
       "has_promo_code",
       "agent_reject"
     ]
+  },
+  "705d957804963984": {
+    "title": "Claude API Credits Disappearing: User Reports Sudden Loss - Emergent",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1YkE3cEtSejdrMzBhY2xMZkZuekI5bTdtWmFvalRTeDkwYmVKMzQ2dlA5d0ZXaVJWd3lJNDNYc29WVThUSmNWVWpKZ3VDS1JhdXJhTndFTVZVdWhIQ3M0ZlFDMWY4dzNBUmxQOG5zUTBjeWJwd2pmYw?oc=5",
+    "source": "google_news",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-11-02T08:00:00+00:00",
+    "first_alerted_at": "2026-12-22T23:36:19.170625+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "ai_unavailable"
+    ]
   }
 }
