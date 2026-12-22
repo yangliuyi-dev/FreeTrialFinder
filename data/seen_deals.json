@@ -26863,5 +26863,29 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "0941a2e36707ace3": {
+    "title": "NVIDIA NIM: nvidia/nemotron-3.5-embed-8b Free API / Developer Tier",
+    "url": "https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-5-embed-8b/",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-22T10:40:33.144515+00:00",
+    "first_alerted_at": "2026-12-22T10:40:44.367985+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "NVIDIA NIM: free nemotron-3.5-embed-8b API, up to 40 RPM",
+    "why": "A no-credit-card OpenAI-compatible key gives you a 131K-context embedding model for RAG and semantic search without paying per token.",
+    "action": "Register a free NVIDIA Developer account at `build.nvidia.com` (SMS verification required, no card). Generate an `nvapi-...` key under Settings, API Keys and save it immediately. Point your client at base URL `https://integrate.api.nvidia.com/v1` with model id `nvidia/nemotron-3.5-embed-8b`. Call it",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, up to 40 RPM",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
