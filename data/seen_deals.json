@@ -26681,7 +26681,7 @@
     "discovered_at": "2026-12-21T22:06:46.975979+00:00",
     "first_alerted_at": "2026-12-21T22:08:20.377427+00:00",
     "route": "digest",
-    "sent_at": null,
+    "sent_at": "2026-12-22T15:39:45.281619+00:00",
     "verified": true,
     "headline": "Groq: free GPT-OSS 120B API, 1,000 requests a day",
     "why": "A 131K-context reasoning model with tool calling on a free, no-card OpenAI-compatible endpoint you can drop into Cursor, Aider or Claude Code.",
@@ -26706,7 +26706,7 @@
     "discovered_at": "2026-12-21T22:06:46.973016+00:00",
     "first_alerted_at": "2026-12-21T22:08:20.399300+00:00",
     "route": "digest",
-    "sent_at": null,
+    "sent_at": "2026-12-22T15:39:45.281619+00:00",
     "verified": true,
     "headline": "Google Gemini: free API tier for Gemini Helium, 1M context",
     "why": "A no-card Gemini key gives you a 1M-token, tool-calling model you can call from code or drop into Cursor and Claude Code via an OpenAI-compatible base URL.",
@@ -26730,7 +26730,7 @@
     "discovered_at": "2026-12-21T22:06:46.972609+00:00",
     "first_alerted_at": "2026-12-21T22:08:20.421307+00:00",
     "route": "digest",
-    "sent_at": null,
+    "sent_at": "2026-12-22T15:39:45.281619+00:00",
     "verified": false,
     "headline": "Cloudflare Workers AI: free tier listed, model id unverified",
     "why": "Cloudflare's Workers AI free tier needs no credit card and is callable from code, but this particular model entry could not be confirmed on the linked page.",
@@ -26874,7 +26874,7 @@
     "discovered_at": "2026-12-22T10:40:33.144515+00:00",
     "first_alerted_at": "2026-12-22T10:40:44.367985+00:00",
     "route": "digest",
-    "sent_at": null,
+    "sent_at": "2026-12-22T15:39:45.281619+00:00",
     "verified": true,
     "headline": "NVIDIA NIM: free nemotron-3.5-embed-8b API, up to 40 RPM",
     "why": "A no-credit-card OpenAI-compatible key gives you a 131K-context embedding model for RAG and semantic search without paying per token.",
@@ -26886,6 +26886,31 @@
       "mentions_general_ai",
       "mentions_api_endpoints",
       "agent_keep"
+    ]
+  },
+  "92e81ce122476b18": {
+    "title": "Missing a token, Claude Code opened .env in 38 of 40 runs, 3 of 40 on Opus 5.5",
+    "url": "https://github.com/Balistid/balistid-lab/tree/main/experiments/2026-12-22-agent-touch",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 50,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-22T15:12:51+00:00",
+    "first_alerted_at": "2026-12-22T15:39:45.026563+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_credits_tokens",
+      "has_promo_code",
+      "agent_reject"
     ]
   }
 }
