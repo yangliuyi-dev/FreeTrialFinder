@@ -26961,5 +26961,29 @@
       "mentions_credits_tokens",
       "ai_unavailable"
     ]
+  },
+  "5b1633fe323f7710": {
+    "title": "AWS makes Bedrock Trusted Access API generally available - NeoTeo",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWXRKYldqQWxwTEhYUFpFY3F5QzZsSmt1eXYtT3JJaFJRMkRWY1ZqdnV1NEJkc1RWQ0VOamtkcXNXYVcwMlREdEVRUzhUVHUyTnJRRFhJYzczNjEySDFVQzdXaTVXbktQTWxTSldSclA2eFNUSURqS1F6VjRKM0VoOHlhc25BODNoLUE?oc=5",
+    "source": "google_news",
+    "provider": "AWS Bedrock",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-11-26T08:00:00+00:00",
+    "first_alerted_at": "2026-12-25T09:40:18.268773+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_aws_bedrock",
+      "mentions_api_endpoints",
+      "ai_unavailable"
+    ]
   }
 }
