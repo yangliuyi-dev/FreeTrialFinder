@@ -27899,5 +27899,127 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "8e3bb3dce1401205": {
+    "title": "Show HN: I Brought TanStack Query to Go",
+    "url": "https://github.com/Waterkyuu/soroi",
+    "source": "hacker_news",
+    "provider": "General AI",
+    "score": 75,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2026-12-27T12:34:38+00:00",
+    "first_alerted_at": "2026-12-27T12:35:42.830991+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "mentions_ide_tools",
+      "has_promo_code",
+      "agent_reject"
+    ]
+  },
+  "ab760e59b736bfc9": {
+    "title": "mistral-large-3 Free API / Developer Tier",
+    "url": "https://freellm.net/models/mistral-ai/mistral-large-3",
+    "source": "github_curated",
+    "provider": "Mistral",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T12:35:24.222461+00:00",
+    "first_alerted_at": "2026-12-27T12:35:42.843585+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Mistral: free monthly API credits for Mistral Large 3",
+    "why": "Mistral Large 3 is a 256K-context flagship model you can call from code with an OpenAI-style SDK, and the monthly credit covers real usage before any billing starts.",
+    "action": "Sign up at `console.mistral.ai` and open the Subscription tab to confirm your included API/Studio allowance. Create an API key and export it as `MISTRAL_API_KEY`. Point your client at base URL `https://api.mistral.ai/v1` with model id `mistral-large-3`. Keep pay-as-you-go disabled so usage stops whe",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$10/month API credits",
+    "reasons": [
+      "mentions_mistral",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "c9363ee73d6835f1": {
+    "title": "openai/gpt-oss-safeguard-20b Free API / Developer Tier",
+    "url": "https://freellm.net/models/groq/openai-gpt-oss-safeguard-20b-2",
+    "source": "github_curated",
+    "provider": "OpenAI",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T12:35:24.222510+00:00",
+    "first_alerted_at": "2026-12-27T12:35:42.856011+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Groq: free API tier for openai/gpt-oss-safeguard-20b",
+    "why": "A no-card free key on Groq's OpenAI-compatible endpoint gives you a 131K-context reasoning model for policy screening and moderation calls from code.",
+    "action": "Sign up at `console.groq.com` (no credit card needed). Create a `gsk_...` key at `console.groq.com/keys` and copy it immediately. Point your client at base URL `https://api.groq.com/openai/v1` with model `openai/gpt-oss-safeguard-20b`. Keep prompts small: the free tier is 3 RPM, 1,000 RPD, 2,000 TPM",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier: 1,000 requests/day, 200K toke",
+    "reasons": [
+      "mentions_openai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "e4787c548d338a24": {
+    "title": "openai/gpt-oss-20b Free API / Developer Tier",
+    "url": "https://freellm.net/models/groq/openai-gpt-oss-20b-2",
+    "source": "github_curated",
+    "provider": "OpenAI",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T12:35:24.222534+00:00",
+    "first_alerted_at": "2026-12-27T12:35:42.868349+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Groq: free API tier for openai/gpt-oss-20b, 1,000 requests a day",
+    "why": "Groq serves this 131K-context reasoning model on a permanent free tier with an OpenAI-compatible endpoint, so you can point existing SDK code at it without a card.",
+    "action": "Sign up at `console.groq.com` with Google, GitHub or email (no credit card). Create a key at `console.groq.com/keys` and copy the `gsk_...` token immediately. Set base URL to `https://api.groq.com/openai/v1` and model to `openai/gpt-oss-20b`. Keep prompts small: the free tier caps at 8,000 TPM and o",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier: 30 RPM, 1,000 RPD, 8,000 TPM,",
+    "reasons": [
+      "mentions_openai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "19101e0e138073d0": {
+    "title": "openai/gpt-oss-120b Free API / Developer Tier",
+    "url": "https://freellm.net/models/groq/openai-gpt-oss-120b-2",
+    "source": "github_curated",
+    "provider": "OpenAI",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T12:35:24.222556+00:00",
+    "first_alerted_at": "2026-12-27T12:35:42.885241+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Groq: free API tier for openai/gpt-oss-120b, 1,000 requests a day",
+    "why": "Groq serves this 131K-context reasoning model on a free tier with an OpenAI-compatible endpoint, so it drops straight into your SDKs and coding agents without a card.",
+    "action": "Sign up at `console.groq.com` (no credit card needed). Create a `gsk_...` key at `console.groq.com/keys` and copy it immediately. Point your client at base URL `https://api.groq.com/openai/v1` with model `openai/gpt-oss-120b`. Keep prompts under the 8,000 TPM cap to avoid HTTP 413 errors.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier: 30 RPM, 1,000 RPD, 8,000 TPM,",
+    "reasons": [
+      "mentions_openai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
