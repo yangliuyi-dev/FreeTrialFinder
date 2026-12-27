@@ -28861,5 +28861,125 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "135d84a8afadc570": {
+    "title": "nvidia/llama-nemotron-embed-vl-1b-v2 Free API / Developer Tier",
+    "url": "https://freellm.net/models/nvidia-nim/nvidia-llama-nemotron-embed-vl-1b-v2",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T18:33:13.125795+00:00",
+    "first_alerted_at": "2026-12-27T18:33:36.584289+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "NVIDIA NIM: free API key for llama-nemotron-embed-vl-1b-v2",
+    "why": "A free, OpenAI-compatible embedding endpoint with 131K context and image input, callable from your own code with no card on file.",
+    "action": "Register a free NVIDIA Developer account at `build.nvidia.com` (SMS phone verification, no credit card). Generate an `nvapi-...` key under Settings, API Keys and save it immediately. Point your client at base URL `https://integrate.api.nvidia.com/v1` with model id `nvidia/llama-nemotron-embed-vl-1b-",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, up to 40 RPM",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "0496e7b4fab61066": {
+    "title": "deepseek-ai/DeepSeek-V4.1-Flash Free API / Developer Tier",
+    "url": "https://freellm.net/models/modelscope/deepseek-ai-deepseek-v4-1-flash",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T18:33:13.125843+00:00",
+    "first_alerted_at": "2026-12-27T18:33:36.685529+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "ModelScope: free DeepSeek-V4.1-Flash API, 2,000 requests a day",
+    "why": "DeepSeek is on your priority list and this is a no-card, OpenAI-compatible key you can call from code today, with reasoning and tool calling on an 8K context.",
+    "action": "Sign up at modelscope.cn with an Alibaba account or phone number; no credit card is needed. Open Access Tokens and create a token. Point your OpenAI client at base URL `https://api-inference.modelscope.cn/v1` with model `deepseek-ai/DeepSeek-V4.1-Flash`. Store the key as `MODELSCOPE_API_KEY`. Keep r",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 2,000 requests/day, 8K co",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "b2ef4ed78450e9b1": {
+    "title": "nex-agi/Nex-N2.5-mini Free API / Developer Tier",
+    "url": "https://freellm.net/models/modelscope/nex-agi-nex-n2-5-mini",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T18:33:13.125881+00:00",
+    "first_alerted_at": "2026-12-27T18:33:36.795778+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "ModelScope: free API key for nex-agi/Nex-N2.5-mini, 8K context",
+    "why": "A no-card free key on an OpenAI-compatible endpoint gives you another fallback model to call from code when your main provider rate-limits.",
+    "action": "Sign up at modelscope.cn (Alibaba account or phone, no credit card). Open Access Tokens and create a token. Set `MODELSCOPE_API_KEY` to that token. Point your OpenAI client at base URL `https://api-inference.modelscope.cn/v1` with model `nex-agi/Nex-N2.5-mini`. Keep requests short: 8K context, 4K ma",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier on ModelScope (shared dail",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "5dbeb7ef533b4760": {
+    "title": "nex-agi/Nex-N2.5-Pro Free API / Developer Tier",
+    "url": "https://freellm.net/models/modelscope/nex-agi-nex-n2-5-pro",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T18:33:13.125923+00:00",
+    "first_alerted_at": "2026-12-27T18:33:36.904023+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "ModelScope: free API key for nex-agi/Nex-N2.5-Pro, 8K context",
+    "why": "A no-card free key on an OpenAI-compatible endpoint gives you another fallback model to call from code when your main providers rate-limit.",
+    "action": "Sign up at modelscope.cn with an Alibaba account or phone number; no credit card is needed. Open Access Tokens and create a token. Point your OpenAI client at base URL `https://api-inference.modelscope.cn/v1` with model `nex-agi/Nex-N2.5-Pro` and the token in `MODELSCOPE_API_KEY`. Keep requests shor",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier (ModelScope, ~2,000 reques",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "3b5e40ea0d5ef0bf": {
+    "title": "Qwen/Qwen3.8-Flash-Next Free API / Developer Tier",
+    "url": "https://freellm.net/models/modelscope/qwen-qwen3-8-flash-next",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T18:33:13.125963+00:00",
+    "first_alerted_at": "2026-12-27T18:33:36.964403+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "ModelScope: free Qwen3.8-Flash-Next API, OpenAI-compatible",
+    "why": "A no-card free tier for a 125B MoE model with tool calling and JSON mode that you can call straight from the OpenAI SDK.",
+    "action": "Sign up at modelscope.cn (Alibaba account or phone, no credit card). Open Access Tokens and create a token. Export it as `MODELSCOPE_API_KEY`. Point your OpenAI client at `https://api-inference.modelscope.cn/v1` and use model id `Qwen/Qwen3.8-Flash-Next`. Note the 8K context and 4K output cap; the s",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, ~2,000 requests/day",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
