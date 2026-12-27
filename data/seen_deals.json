@@ -29341,5 +29341,125 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "e34078403bbd8318": {
+    "title": "iceman-free Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/iceman-free",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T21:32:52.253388+00:00",
+    "first_alerted_at": "2026-12-27T21:33:19.059579+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OpenCode Zen: free iceman-free API, 262K context",
+    "why": "A no-card free key on an OpenAI-compatible endpoint with 262K context is enough for multi-file coding agents and backend calls.",
+    "action": "Sign in at `opencode.ai/auth` and create a workspace (no billing card needed). Generate an API key in the workspace Keys section. Point your client at base URL `https://opencode.ai/zen/v1` with model id `iceman-free`. Send requests from a server or CLI, since browser CORS is blocked. Check live free",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier, $0 per 1M tokens",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "93a71a3775a49648": {
+    "title": "recursive/flint-v1.0:free Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/recursive-flint-v1-0-free",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T21:32:52.253453+00:00",
+    "first_alerted_at": "2026-12-27T21:33:19.082928+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Kilo Code: free flint-v1.0 API, 200 req/hr, no card",
+    "why": "A free OpenAI-compatible endpoint with 262K context and tool calling that you can point an SDK or coding agent at without a credit card.",
+    "action": "Sign up at kilo.ai with GitHub login (no credit card). Open API Keys and generate a key. Set the base URL to `https://api.kilo.ai/api/gateway` and the model to `recursive/flint-v1.0:free`. Store the key as `KILO_CODE_API_KEY`.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier: 200 req/hr, 262K context, 235",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "1ecb383704de219d": {
+    "title": "xingchen-agi/xing4.0-29b-a4b:free Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/xingchen-agi-xing4-0-29b-a4b-free",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T21:32:52.253502+00:00",
+    "first_alerted_at": "2026-12-27T21:33:19.106129+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Kilo Code: free xing4.0-29b-a4b API, 200 req/hr, no card",
+    "why": "A 262K-context reasoning model with tool calling and an OpenAI-compatible endpoint, free and callable from your own code without a credit card.",
+    "action": "Sign up at kilo.ai with GitHub login (no credit card). Generate an API key in the API Keys section. Point your OpenAI client at base URL `https://api.kilo.ai/api/gateway` with model `xingchen-agi/xing4.0-29b-a4b:free`. Keep calls under the listed 200 req/hr free-tier limit.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier, 200 req/hr, 262K context",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "fe67d0672c9fb6b2": {
+    "title": "nvidia/nemotron-3.5-super-vl:free Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/nvidia-nemotron-3-5-super-vl-free",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T21:32:52.253549+00:00",
+    "first_alerted_at": "2026-12-27T21:33:19.135516+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Kilo Code: free Nemotron 3.5 Super VL API, 200 req/hr",
+    "why": "It is a no-card OpenAI-compatible key for a 1M-context multimodal model, so you can call it straight from your SDK or coding agent.",
+    "action": "Sign up at kilo.ai with GitHub login (no credit card). Open API Keys and generate a key. Point your OpenAI client at base URL `https://api.kilo.ai/api/gateway` with model `nvidia/nemotron-3.5-super-vl:free`. Store the key as `KILO_CODE_API_KEY`. Expect roughly 200 requests per hour.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 200 req/hr, 1M context",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "e72b5871dbf0b457": {
+    "title": "stealth/glyph-cluster Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/stealth-glyph-cluster",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T21:32:52.253595+00:00",
+    "first_alerted_at": "2026-12-27T21:33:19.160376+00:00",
+    "route": "now",
+    "sent_at": "2026-12-27T21:33:19.160376+00:00",
+    "verified": true,
+    "headline": "Kilo Code: free stealth/glyph-cluster API, 200 req/hr",
+    "why": "A 256K-context reasoning model with tool calling, callable from code through an OpenAI-compatible endpoint at no cost while it is in stealth.",
+    "action": "Sign up at kilo.ai with GitHub login; no credit card needed. Generate an API key under API Keys. Point your OpenAI client at base URL `https://api.kilo.ai/api/gateway` with model `stealth/glyph-cluster`. Test with `curl -X POST \"https://api.kilo.ai/api/gateway/chat/completions\" -H \"Authorization: Be",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 200 req/hr, 256K context",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
