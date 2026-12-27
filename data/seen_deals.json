@@ -27534,5 +27534,126 @@
       "mentions_credits_tokens",
       "agent_keep"
     ]
+  },
+  "1613fae80e4dc4a0": {
+    "title": "I built a guide to finding $1,500 in AI API credit opportunities",
+    "url": "https://freeapiaccess.com/",
+    "source": "hacker_news",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T20:36:18+00:00",
+    "first_alerted_at": "2026-12-27T10:10:15.238781+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$1,500",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
+  },
+  "16eb08957f82687a": {
+    "title": "[OpenRouter](#openrouter): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/openrouter",
+    "source": "github_curated",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T10:09:51.565007+00:00",
+    "first_alerted_at": "2026-12-27T10:10:15.296099+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OpenRouter: free API key, 50 requests/day on :free models",
+    "why": "A no-card OpenAI-compatible key that works in Cursor, Cline and the Python SDK gives you 25 free models up to 1M context for testing and side projects.",
+    "action": "Create a free account at openrouter.ai (Google, GitHub or email; no card). Enable \"Enable free endpoints that may publish prompts\" at openrouter.ai/settings/privacy, otherwise :free calls return 404. Generate a key at openrouter.ai/settings/keys and set a $0 credit limit so paid models cannot bill. ",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "50 requests/day free (1,000/day after on",
+    "reasons": [
+      "mentions_openrouter",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "aa46f49af54ece0f": {
+    "title": "[Google Gemini](#google-gemini): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/google-gemini",
+    "source": "github_curated",
+    "provider": "Google",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T10:09:51.565143+00:00",
+    "first_alerted_at": "2026-12-27T10:10:15.341725+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Google Gemini: free AI Studio API key, 15 models, no card",
+    "why": "A permanent free key for Gemini Flash and Gemma models with 1M context and an OpenAI-compatible endpoint means you can call a frontier provider from code at zero cost.",
+    "action": "Sign in at `aistudio.google.com` with a normal Google account (no card or Cloud billing needed). Open \"Get API key\" in the left sidebar and click \"Create API key\" (choose \"Create API key in new project\" for a first key). Copy the key, which starts with `AIza`. Point your client at the OpenAI-compati",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 15 models, up to 1M conte",
+    "reasons": [
+      "mentions_google",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "aa32a671c27ea4c9": {
+    "title": "[Groq](#groq): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/groq",
+    "source": "github_curated",
+    "provider": "Groq",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T10:09:51.565315+00:00",
+    "first_alerted_at": "2026-12-27T10:10:15.427797+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Groq: free API tier, 9 models, no credit card",
+    "why": "Groq gives a permanent free key on an OpenAI-compatible endpoint with very fast inference, so it drops straight into existing SDK and coding-agent setups.",
+    "action": "Sign up at `console.groq.com` with Google, GitHub or email (no card, no phone). Create a `gsk_...` key at `console.groq.com/keys` and copy it immediately, it is shown once. Point your SDK at base URL `https://api.groq.com/openai/v1` with `Authorization: Bearer gsk_...`. Start with `openai/gpt-oss-12",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 9 models, no credit card",
+    "reasons": [
+      "mentions_groq",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "abaea8b76f63c9e4": {
+    "title": "gemini-helium Free API / Developer Tier",
+    "url": "https://freellm.net/models/google-gemini/gemini-helium",
+    "source": "github_curated",
+    "provider": "Google",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T10:09:51.566146+00:00",
+    "first_alerted_at": "2026-12-27T10:10:15.543530+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Google Gemini: free API tier for gemini-helium, 1M context",
+    "why": "A no-card API key gives you a 1M-token multimodal model with tool calling and an OpenAI-compatible endpoint you can drop into coding agents.",
+    "action": "Sign in at `aistudio.google.com` with a standard Google account. Open \"Get API key\" and create a key in a new project; it starts with `AIza`. Call the native endpoint `https://generativelanguage.googleapis.com/v1beta` with model `gemini-helium`, or the OpenAI-compatible base URL `https://generativel",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 1M context / 65K output",
+    "reasons": [
+      "mentions_google",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
