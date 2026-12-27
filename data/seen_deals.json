@@ -27779,5 +27779,125 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "7ee7b0a865584aad": {
+    "title": "gemini-3.8-flash Free API / Developer Tier",
+    "url": "https://freellm.net/models/google-gemini/gemini-3-8-flash",
+    "source": "github_curated",
+    "provider": "Google",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T11:37:54.601220+00:00",
+    "first_alerted_at": "2026-12-27T11:38:18.773639+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Gemini 3.8 Flash: free API tier via Google AI Studio",
+    "why": "A 1M-context multimodal Gemini Flash model you can call from code for free, with an OpenAI-compatible endpoint and no card required.",
+    "action": "Sign in at `aistudio.google.com` with a standard Google account. Open \"Get API key\" and create a key in a new project; it starts with `AIza`. Call the native endpoint `https://generativelanguage.googleapis.com/v1beta` with model `gemini-3.8-flash`, or the OpenAI-compatible base URL `https://generati",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 1M context, 65K max outpu",
+    "reasons": [
+      "mentions_google",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "232b1b54d097bb7b": {
+    "title": "gemini-3.7-flash Free API / Developer Tier",
+    "url": "https://freellm.net/models/google-gemini/gemini-3-7-flash",
+    "source": "github_curated",
+    "provider": "Google",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T11:37:54.601255+00:00",
+    "first_alerted_at": "2026-12-27T11:38:18.792796+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Google Gemini: free API tier for gemini-3.7-flash, 1M context",
+    "why": "A 1M-context multimodal Gemini model you can call from code for free, with an OpenAI-compatible endpoint that drops into Cursor, Cline or Aider.",
+    "action": "Sign in to Google AI Studio at `aistudio.google.com` with a standard Google account (no card needed). Open \"Get API key\" and create a key in a new project; it starts with `AIza`. Set `GEMINI_API_KEY` in your environment. Native endpoint: `https://generativelanguage.googleapis.com/v1beta` with model ",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 1M context, 65K max outpu",
+    "reasons": [
+      "mentions_google",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "0613b4df89d292e9": {
+    "title": "gemini-3.6-flash Free API / Developer Tier",
+    "url": "https://freellm.net/models/google-gemini/gemini-3-6-flash",
+    "source": "github_curated",
+    "provider": "Google",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T11:37:54.601287+00:00",
+    "first_alerted_at": "2026-12-27T11:38:18.810793+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Google Gemini: free API tier for gemini-3.6-flash, 1M context",
+    "why": "A no-card free key gets you a 1M-context multimodal model with tool calling through both the native and OpenAI-compatible endpoints.",
+    "action": "Sign in at `aistudio.google.com` with a standard Google account. Open \"Get API key\" and create a key in a new project; it starts with `AIza`. Call the OpenAI-compatible base URL `https://generativelanguage.googleapis.com/v1beta/openai/` with model `gemini-3.6-flash`, or the native endpoint `https://",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 1M context, 65K max outpu",
+    "reasons": [
+      "mentions_google",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "d68a84e45846696f": {
+    "title": "mistral-medium-3-5-128b Free API / Developer Tier",
+    "url": "https://freellm.net/models/mistral-ai/mistral-medium-3-5-128b",
+    "source": "github_curated",
+    "provider": "Mistral",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T11:37:54.603300+00:00",
+    "first_alerted_at": "2026-12-27T11:38:18.828805+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Mistral: free $10/month API credits, OpenAI-compatible",
+    "why": "Mistral Medium 3.5 (128B) with 256K context and tool calling is callable from your own code against a monthly free credit allowance instead of a browser chat.",
+    "action": "Sign up at `console.mistral.ai` and check the Subscription tab. Activate the Free/Experiment plan under Workspace → Billing if keys return a subscription error. Create a key at `console.mistral.ai/api-keys` and copy it immediately. Point your client at base URL `https://api.mistral.ai/v1` with model",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$10/month API credits",
+    "reasons": [
+      "mentions_mistral",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "76bb273fd0a34092": {
+    "title": "mistral-small-4 Free API / Developer Tier",
+    "url": "https://freellm.net/models/mistral-ai/mistral-small-4",
+    "source": "github_curated",
+    "provider": "Mistral",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T11:37:54.603352+00:00",
+    "first_alerted_at": "2026-12-27T11:38:18.846677+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Mistral: free monthly API credits, Mistral Small 4 (256K context)",
+    "why": "Mistral is on your priority list and this is a callable OpenAI-compatible endpoint with a 256K-context model, so it works as a free fallback in code without a card.",
+    "action": "Sign up at `console.mistral.ai` and open the Subscription tab to confirm your free monthly API allowance. Create an API key and export it as `MISTRAL_API_KEY`. Point your client at base URL `https://api.mistral.ai/v1` with model id `mistral-small-4`. Keep pay-as-you-go off so usage stops when the mo",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$10/month API credits (account-dependent",
+    "reasons": [
+      "mentions_mistral",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
