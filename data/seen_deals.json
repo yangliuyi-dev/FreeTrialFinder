@@ -28141,5 +28141,125 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "ddd07906f9672d44": {
+    "title": "[OpenCode Zen](#opencode-zen): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/opencode",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T14:26:56.473336+00:00",
+    "first_alerted_at": "2026-12-27T14:27:24.070068+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OpenCode Zen: free OpenAI-compatible API, 20 models, no card",
+    "why": "You get a no-card API key for coding and reasoning models you can call from scripts or an agent via a standard Chat Completions endpoint.",
+    "action": "Sign in at `https://opencode.ai/auth` and create a workspace (no billing card needed). Open the Keys section and create an API key. Point your client at base URL `https://opencode.ai/zen/v1` with `Authorization: Bearer $OPENCODE_API_KEY`. Start with a free slug such as `big-pickle`, `deepseek-v4-fla",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 20 free models, no credit",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "57d9c556bdce0fc0": {
+    "title": "[Kilo Code](#kilo-code): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/kilo-code",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T14:26:56.473375+00:00",
+    "first_alerted_at": "2026-12-27T14:27:24.084632+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Kilo Code: free OpenAI-compatible API, 200 req/hr, no card",
+    "why": "A no-card free key on a coding-focused router gives you 18 free models (Nemotron, Cohere North Mini Code, poolside) behind one OpenAI-compatible endpoint.",
+    "action": "Sign in at `kilo.ai` with GitHub (no card, no phone). Open API Keys and generate a key. Point your OpenAI client at base URL `https://api.kilo.ai/api/gateway` with model `kilo-auto/free` or a specific id like `nvidia/nemotron-3-ultra-550b-a55b:free`. Store the key as `KILO_CODE_API_KEY`.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier: 18 models, 200 req/hr, up to ",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "2b0051b304e54f13": {
+    "title": "[AMD Radeon Cloud](#amd-radeon-cloud) CN: Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/amd",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T14:26:56.473416+00:00",
+    "first_alerted_at": "2026-12-27T14:27:24.099380+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "AMD Radeon Cloud: free OpenAI-compatible API, 1 credit/day",
+    "why": "It is a no-card free key on DeepSeek, GLM, Qwen and Gemma models you can call from code, though the CN portal needs a phone number.",
+    "action": "Sign up at `https://developer.amd.com.cn/radeon/tokenfactory` with a phone number and email. Redeem the free credits once in Token Factory before creating a key. Create an `rc-` API key. Point your client at base URL `https://developer.amd.com.cn/radeon/api/v1`.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "5 credits/day for 14 days, then 1 credit",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "7c178737adf816e9": {
+    "title": "[Cohere](#cohere): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/cohere",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T14:26:56.473490+00:00",
+    "first_alerted_at": "2026-12-27T14:27:24.113736+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Cohere: free Trial API key, 1,000 calls/month, no card",
+    "why": "Gives you a real API key for Command A and Aya models through an OpenAI-compatible endpoint, with no card and no phone verification.",
+    "action": "Sign up at `dashboard.cohere.com` with email, Google or GitHub (no card). Open API Keys and generate a Trial key. Point your OpenAI client at base URL `https://api.cohere.com/v2` (or `https://api.cohere.ai/compatibility/v1` for the OpenAI SDK) and call a model such as `command-a-111b` or `command-r`",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "1,000 API calls/month on a free Trial ke",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "135466b7640971aa": {
+    "title": "[OVHcloud AI Endpoints](#ovhcloud-ai-endpoints): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/ovhcloud-ai-endpoints",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T14:26:56.473603+00:00",
+    "first_alerted_at": "2026-12-27T14:27:24.128023+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OVHcloud AI Endpoints: free OpenAI-compatible API, 8 models",
+    "why": "It is a no-card, no-phone free tier with an OpenAI-compatible base URL, so you can point an existing SDK or coding agent at it in one line.",
+    "action": "Go to `https://endpoints.ai.cloud.ovh.net`. The anonymous tier needs no registration, so you can send requests right away. Set the base URL to `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` and use a model id such as `qwen3.8-27b` or `gpt-oss-120b`. Create an OVHcloud account and generate an API",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 8 models, 2 RPM anonymous",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
