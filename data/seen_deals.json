@@ -29221,5 +29221,125 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "4d0b6388ea273f27": {
+    "title": "nvidia/nemotron-3-ultra-550b-a55b:free Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T21:00:16.712718+00:00",
+    "first_alerted_at": "2026-12-27T21:01:27.276219+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OpenRouter: free Nemotron 3 Ultra 550B API, 1M context",
+    "why": "A 1M-context, tool-calling model you can call from code at $0 per token, with 50 requests a day on a free key and no card needed.",
+    "action": "Create a free account at openrouter.ai (Google, GitHub or email; no card). Enable \"Enable free endpoints that may publish prompts\" at openrouter.ai/settings/privacy, or every :free call returns 404. Generate a key at openrouter.ai/settings/keys and export it as `OPENROUTER_API_KEY`. Point your clien",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier: $0 per 1M tokens, 50 requ",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "7d440876aa320954": {
+    "title": "flint-v1.1-free Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/flint-v1-1-free",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T21:00:16.712766+00:00",
+    "first_alerted_at": "2026-12-27T21:01:27.295900+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OpenCode Zen: Flint 1.1 Free API, 262K context, no card",
+    "why": "A free, OpenAI-compatible endpoint with a 262K window is enough for multi-file coding agents and costs nothing to try.",
+    "action": "Sign in at `opencode.ai/auth` and create a workspace account (no billing card needed). Create a new key in the workspace Keys section and export it as `OPENCODE_API_KEY`. Point your OpenAI SDK at base URL `https://opencode.ai/zen/v1` with model `flint-v1.1-free`. Call it from a server or CLI, not a ",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, $0 per 1M tokens",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "9b133a188cf9050c": {
+    "title": "muse-ember-1.1-free Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/muse-ember-1-1-free",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T21:00:16.712803+00:00",
+    "first_alerted_at": "2026-12-27T21:01:27.315084+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OpenCode Zen: free Muse Ember 1.1 API, 1M context",
+    "why": "A 1M-token free model behind an OpenAI-compatible endpoint means you can point existing SDK code or a CLI agent at it without a card or a paid plan.",
+    "action": "Sign in at `opencode.ai/auth` and create a workspace (no billing card needed). Create a new API key in the workspace Keys section and export it as `OPENCODE_API_KEY`. Point your OpenAI client at base URL `https://opencode.ai/zen/v1` with model `muse-ember-1.1-free`. Send calls from a server or CLI, ",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, $0 per 1M input and outpu",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "d6371d50ca7118da": {
+    "title": "mimo-v2.6-flash-free Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/mimo-v2-6-flash-free",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T21:00:16.712838+00:00",
+    "first_alerted_at": "2026-12-27T21:01:27.338777+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OpenCode Zen: MiMo-V2.6-Flash Free, 200K context, no card",
+    "why": "A free 200K-context model on an OpenAI-compatible endpoint you can call from a CLI agent or backend without a credit card.",
+    "action": "Sign in at `opencode.ai/auth` and create a workspace account (no billing card needed). Create an API key under the workspace Keys section. Point your OpenAI SDK at base URL `https://opencode.ai/zen/v1` with model id `mimo-v2.6-flash-free`. Send calls from a server or CLI, since direct browser CORS i",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, $0 per 1M tokens",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "cb65caf7555c2096": {
+    "title": "deepseek-v4.1-flash-free Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/deepseek-v4-1-flash-free",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T21:00:16.712873+00:00",
+    "first_alerted_at": "2026-12-27T21:01:27.413106+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OpenCode Zen: free DeepSeek V4.1 Flash API, 200K context",
+    "why": "A no-card free key on an OpenAI-compatible endpoint gives you a 200K-context model you can call from scripts and coding agents at $0 per token.",
+    "action": "Sign in at `opencode.ai/auth` and create a workspace account (no billing card needed). Create a key in the workspace Keys section. Point your client at base URL `https://opencode.ai/zen/v1` with model id `deepseek-v4.1-flash-free` and `Authorization: Bearer $OPENCODE_API_KEY`. Call it from a server ",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, $0 per 1M tokens, 200K co",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
