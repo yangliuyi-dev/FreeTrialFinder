@@ -29557,5 +29557,125 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "dd0c31b1319af6ce": {
+    "title": "dots-studio/dots-3-note-preview:free Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/dots-studio-dots-3-note-preview-free",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T23:00:13.589791+00:00",
+    "first_alerted_at": "2026-12-27T23:01:27.876561+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Kilo Code: free dots-3-note-preview API, 200 req/hr",
+    "why": "A 512K-context model with tool calling and vision is callable from code through an OpenAI-compatible endpoint at no cost and without a card.",
+    "action": "Sign up at kilo.ai with GitHub login (no credit card). Open API Keys and generate a key. Point your OpenAI client at base URL `https://api.kilo.ai/api/gateway` with model `dots-studio/dots-3-note-preview:free`. Keep calls under the listed 200 req/hr limit.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 200 req/hr, 512K context",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "b89c99c018c04f79": {
+    "title": "codestral Free API / Developer Tier",
+    "url": "https://freellm.net/models/mistral-ai/codestral",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T23:00:13.590021+00:00",
+    "first_alerted_at": "2026-12-27T23:01:27.891568+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Mistral: Codestral free API, $10/month credits",
+    "why": "Codestral is a 128K-context coding model you can call from code through Mistral's OpenAI-compatible endpoint on a free account's monthly credit allowance.",
+    "action": "Sign up at `console.mistral.ai` and open Workspace, then Billing/Subscription to activate the Free/Experiment plan. Create a key at `console.mistral.ai/api-keys` and copy it immediately. Point your client at base URL `https://api.mistral.ai/v1` with model id `codestral` and export the key as `MISTRA",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$10/month API credits",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "b657b95d083646af": {
+    "title": "ministral-3-8b Free API / Developer Tier",
+    "url": "https://freellm.net/models/mistral-ai/ministral-3-8b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T23:00:13.590118+00:00",
+    "first_alerted_at": "2026-12-27T23:01:27.906320+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Mistral: free monthly API credits, Ministral 3 8B via OpenAI-compatible API",
+    "why": "Mistral is a priority provider and this gives you a real API key with roughly $10 of monthly credits on a 256K-context model you can call from code.",
+    "action": "Sign up at `console.mistral.ai` and open the Subscription tab to confirm your free monthly API/Studio allowance. Activate API access under Workspace, then Billing/Subscription, before creating a key. Create an API key and export it as `MISTRAL_API_KEY`. Point your client at base URL `https://api.mis",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "~$10/month API credits",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "da0445a078a60e5d": {
+    "title": "meta-llama/llama-prompt-guard-2-22m Free API / Developer Tier",
+    "url": "https://freellm.net/models/groq/meta-llama-llama-prompt-guard-2-22m",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T23:00:13.590220+00:00",
+    "first_alerted_at": "2026-12-27T23:01:27.920896+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Groq: free API tier for llama-prompt-guard-2-22m",
+    "why": "A free, no-card OpenAI-compatible endpoint for a small prompt-injection/moderation classifier you can call from code.",
+    "action": "Sign up at `console.groq.com` (no credit card). Create a `gsk_...` key at `console.groq.com/keys` and copy it immediately. Point your SDK at base URL `https://api.groq.com/openai/v1` with model `meta-llama/llama-prompt-guard-2-22m`. Watch the free-tier RPM/TPM caps; oversized prompts return HTTP 413",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, no credit card",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "bb33a1603162319b": {
+    "title": "meta-llama/llama-prompt-guard-2-86m Free API / Developer Tier",
+    "url": "https://freellm.net/models/groq/meta-llama-llama-prompt-guard-2-86m",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T23:00:13.590244+00:00",
+    "first_alerted_at": "2026-12-27T23:01:27.935395+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Groq: free API tier for llama-prompt-guard-2-86m",
+    "why": "A no-card Groq key gives you a free OpenAI-compatible moderation classifier you can call from code, useful as a cheap prompt-injection or content filter in front of your main model.",
+    "action": "Sign up at `console.groq.com` with Google, GitHub or email; no credit card is needed. Create a `gsk_...` key at `console.groq.com/keys` and copy it immediately. Point your SDK at base URL `https://api.groq.com/openai/v1` with model `meta-llama/llama-prompt-guard-2-86m`. Keep prompts small: Groq enfo",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier, 8K context / 4K output",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
