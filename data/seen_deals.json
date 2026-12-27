@@ -28621,5 +28621,125 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "0fc0d84597c21db5": {
+    "title": "aion-labs/aion-3.0 Free API / Developer Tier",
+    "url": "https://freellm.net/models/aion-labs/aion-labs-aion-3-0",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T17:04:35.883056+00:00",
+    "first_alerted_at": "2026-12-27T17:04:59.591330+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Aion Labs: free aion-3.0 API tier, 15 RPM and 20K tokens a day",
+    "why": "It is a no-card free API key for a 128K-context reasoning model with tool calling, callable from the OpenAI SDK.",
+    "action": "Sign up at aionlabs.ai with email; no credit card is required. Generate a key under API Keys in the dashboard. Point your client at base URL `https://api.aionlabs.ai/v1` with model `aion-labs-aion-3-0`. Keep requests under 15 RPM and 20K tokens per day.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier: 15 RPM, 20K tokens/day, 1",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "8eee2adf4a01aed2": {
+    "title": "aion-labs/aion-2.0 Free API / Developer Tier",
+    "url": "https://freellm.net/models/aion-labs/aion-labs-aion-2-0",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T17:04:35.883090+00:00",
+    "first_alerted_at": "2026-12-27T17:04:59.610354+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Aion Labs: free aion-2.0 API tier, 15 RPM and 20K tokens/day",
+    "why": "A 128K-context reasoning model with tool calling you can call from code for free, no card needed.",
+    "action": "Sign up at aionlabs.ai with email only, no credit card. Open API Keys in the dashboard and generate a key. Point your client at base URL `https://api.aionlabs.ai/v1` with model id `aion-labs-aion-2-0`. With the OpenAI SDK, export the key as `AION_LABS_API_KEY` and pass `base_url=\"https://api.aionlab",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier: 15 RPM, 20K tokens/day",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "5c27f49a52736a2e": {
+    "title": "aion-labs/aion-rp-llama-3.1-8b Free API / Developer Tier",
+    "url": "https://freellm.net/models/aion-labs/aion-labs-aion-rp-llama-3-1-8b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T17:04:35.883151+00:00",
+    "first_alerted_at": "2026-12-27T17:04:59.628644+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Aion Labs: free API key for aion-rp-llama-3.1-8b, 20K tokens/day",
+    "why": "A no-card free key on an OpenAI-compatible endpoint gives you a spare 32K-context model to call from code when your main provider rate-limits.",
+    "action": "Sign up at aionlabs.ai with email; no credit card is required. Open API Keys in the dashboard and generate a key. Point your client at base URL `https://api.aionlabs.ai/v1` with model id `aion-labs-aion-rp-llama-3-1-8b`. Stay under 15 RPM and 20K tokens per day.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier: 15 RPM, 20K tokens/day",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "bca91cdb52f9a5da": {
+    "title": "glm-4.7-flash Free API / Developer Tier",
+    "url": "https://freellm.net/models/z-ai-zhipu-ai/glm-4-7-flash",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T17:04:35.883196+00:00",
+    "first_alerted_at": "2026-12-27T17:04:59.646969+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Zhipu AI: free GLM-4.7-Flash API, 200K context, OpenAI-compatible",
+    "why": "A free, no-credit-card key for a 200K-context reasoning model with tool calling that drops straight into Cursor, Claude Code or any OpenAI SDK client.",
+    "action": "Sign up at `open.bigmodel.cn` (requires phone verification, no card). Create a key under User Center > API Keys. Set base URL `https://open.bigmodel.cn/api/paas/v4`, model id `glm-4.7`, and export the key as `ZHIPU_API_KEY`. Expect a 1 concurrent request limit. Without a Chinese phone, use `z-ai/glm",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 200K context, 128K max ou",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "f1a8885956fb5734": {
+    "title": "glm-4.6v-flash Free API / Developer Tier",
+    "url": "https://freellm.net/models/z-ai-zhipu-ai/glm-4-6v-flash",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T17:04:35.883229+00:00",
+    "first_alerted_at": "2026-12-27T17:04:59.665481+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Z AI: GLM-4.6V-Flash free API tier, 128K context, OpenAI-compatible",
+    "why": "A permanent free GLM Flash endpoint with vision, tool calling and a 128K window that drops straight into Cursor, Claude Code or any OpenAI SDK client.",
+    "action": "Sign up at `open.bigmodel.cn` (phone verification, no credit card). Create a key under User Center, then API Keys. Point your client at base URL `https://open.bigmodel.cn/api/paas/v4` with model id `glm-4.6` as listed on the page; confirm the vision variant id in the console. Free tier is capped at ",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 1 concurrent request",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
