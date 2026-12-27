@@ -28981,5 +28981,125 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "1fe0d580a36bb543": {
+    "title": "early-access/EA-29B-A4B Free API / Developer Tier",
+    "url": "https://freellm.net/models/modelscope/early-access-ea-29b-a4b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T19:29:48.107798+00:00",
+    "first_alerted_at": "2026-12-27T19:30:07.396492+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "ModelScope: free API tier for EA-29B-A4B, OpenAI-compatible",
+    "why": "A no-credit-card free key on an OpenAI-compatible endpoint gives you another fallback model to call from code when your main providers rate-limit.",
+    "action": "Sign up at modelscope.cn with an Alibaba account or phone number; no credit card is needed. Open Access Tokens and create a token. Export it as `MODELSCOPE_API_KEY`. Point your OpenAI client at base URL `https://api-inference.modelscope.cn/v1` and model `early-access/EA-29B-A4B`. Keep requests short",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 2,000 requests/day total",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "4b3ca2dcecbdab52": {
+    "title": "@cf/thinkingmachines/inkling-2-small Free API / Developer Tier",
+    "url": "https://freellm.net/models/cloudflare-workers-ai/cf-thinkingmachines-inkling-2-small",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T19:29:48.107841+00:00",
+    "first_alerted_at": "2026-12-27T19:30:07.415734+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Cloudflare Workers AI: free API for inkling-2-small, 8K context",
+    "why": "A no-card free tier with an OpenAI-compatible endpoint means you can call a reasoning model from code without paying per token.",
+    "action": "Create a free account at `dash.cloudflare.com`. Copy your 32-character Account ID from Workers & Pages > Overview. Create an API token at `dash.cloudflare.com/profile/api-tokens` with Account > Workers AI > Read. Set `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN`. Point your client at `https://a",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "10,000 Neurons/day free tier",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "b09faf9a76fc495c": {
+    "title": "@cf/deepseek-ai/deepseek-v4.1-flash-1214 Free API / Developer Tier",
+    "url": "https://freellm.net/models/cloudflare-workers-ai/cf-deepseek-ai-deepseek-v4-1-flash-1214",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T19:29:48.107877+00:00",
+    "first_alerted_at": "2026-12-27T19:30:07.435020+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Cloudflare Workers AI: free DeepSeek V4.1 Flash API, 10k Neurons/day",
+    "why": "You get a no-credit-card API key for a DeepSeek model on an OpenAI-compatible endpoint, callable from any SDK or coding agent.",
+    "action": "Create a free account at `dash.cloudflare.com`. Copy your 32-character Account ID from Workers & Pages → Overview. Create an API token at `dash.cloudflare.com/profile/api-tokens` with Account → Workers AI → Read. Point your OpenAI client at `https://api.cloudflare.com/client/v4/accounts/{account_id}",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "10,000 Neurons/day free tier",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "4a9239ced3b3af3d": {
+    "title": "@cf/zai-org/glm-5.3 Free API / Developer Tier",
+    "url": "https://freellm.net/models/cloudflare-workers-ai/cf-zai-org-glm-5-3",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T19:29:48.107913+00:00",
+    "first_alerted_at": "2026-12-27T19:30:07.454092+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Cloudflare Workers AI: free glm-5.3 API, 10k Neurons/day",
+    "why": "You get a no-card API key for a strong GLM model through an OpenAI-compatible endpoint you can call from any SDK.",
+    "action": "Create a free account at `dash.cloudflare.com` (no card needed). Copy your 32-hex Account ID from Workers & Pages > Overview. Create an API token at `dash.cloudflare.com/profile/api-tokens` with Account > Workers AI > Read. Call the OpenAI-compatible base URL `https://api.cloudflare.com/client/v4/ac",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "10,000 Neurons/day free tier",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "27ccabc02403808e": {
+    "title": "@cf/deepseek-ai/deepseek-v4.1-flash-1017 Free API / Developer Tier",
+    "url": "https://freellm.net/models/cloudflare-workers-ai/cf-deepseek-ai-deepseek-v4-1-flash-1017",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T19:29:48.107949+00:00",
+    "first_alerted_at": "2026-12-27T19:30:07.473211+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Cloudflare Workers AI: free DeepSeek V4.1 Flash API tier",
+    "why": "You get a no-card API key for a DeepSeek model through an OpenAI-compatible endpoint, capped by a daily free neuron allowance rather than a trial clock.",
+    "action": "Create a free account at `dash.cloudflare.com` (no card needed). Copy your 32-character Account ID from Workers & Pages → Overview. Create a token at `dash.cloudflare.com/profile/api-tokens` with Account → Workers AI → Read. Call the OpenAI-compatible base URL `https://api.cloudflare.com/client/v4/a",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "10,000 Neurons/day free tier",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
