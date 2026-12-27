@@ -28021,5 +28021,125 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "2f1a44bd160484b2": {
+    "title": "mistral-Nemo-Instruct-2407 Free API / Developer Tier",
+    "url": "https://freellm.net/models/llm7-io/mistral-nemo-instruct-2407",
+    "source": "github_curated",
+    "provider": "Mistral",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T13:39:54.782351+00:00",
+    "first_alerted_at": "2026-12-27T13:40:21.090486+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "LLM7.io: free OpenAI-compatible API for mistral-Nemo-Instruct-2407",
+    "why": "A no-card free token gets you a 128K-context Mistral model with tool calling through a drop-in OpenAI SDK endpoint.",
+    "action": "Get a free token at `token.llm7.io` (no credit card). Point your client at base URL `https://api.llm7.io/v1` with `Authorization: Bearer $LLM7_API_KEY`. Use model id `mistral-Nemo-Instruct-2407`. Check the live model list first, since retired slugs return \"Model is currently unavailable\".",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, rate limits not published",
+    "reasons": [
+      "mentions_mistral",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "922981ba845d3999": {
+    "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+    "url": "https://github.com/ErikHellman/kiri/",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T17:15:56+00:00",
+    "first_alerted_at": "2026-12-27T13:40:21.114439+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_ide_tools",
+      "agent_reject"
+    ]
+  },
+  "781953e08a641ec1": {
+    "title": "[NVIDIA NIM](#nvidia-nim): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/nvidia-nim",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T13:39:54.775263+00:00",
+    "first_alerted_at": "2026-12-27T13:40:21.137897+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "NVIDIA NIM: free API key, 39 models, OpenAI-compatible",
+    "why": "A no-card free tier with 1M-context open-weight models (Kimi K3.1 Pro, GLM 5.3 Flash, Nemotron) you can call from code via an OpenAI-compatible endpoint.",
+    "action": "Sign up at `build.nvidia.com` with a phone number for SMS verification. Generate a key at `build.nvidia.com/settings/api-keys` and save the `nvapi-...` string immediately. Point your client at base URL `https://integrate.api.nvidia.com/v1`. If a model returns HTTP 403, click \"Try API\" on its model c",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier: 39 models, up to 40 RPM",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "34af7eaf5ca81851": {
+    "title": "[ModelScope](#modelscope) CN/Global: Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/modelscope",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T13:39:54.775448+00:00",
+    "first_alerted_at": "2026-12-27T13:40:21.162020+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "ModelScope: free OpenAI-compatible API, 2,000 requests a day",
+    "why": "It is a no-card free tier with Qwen and DeepSeek models behind a standard OpenAI client, so you can point existing code at it in minutes.",
+    "action": "Sign up at modelscope.cn with a phone number and real-name ID (no credit card). Open Access Tokens and create a token. Set the base URL to `https://api-inference.modelscope.cn/v1` for CN or `https://api-inference.modelscope.ai/v1` for Global, matching the region your key was issued in. Call a model ",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier: 2,000 requests/day total,",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "d646b5693fa0b2b4": {
+    "title": "[Cloudflare Workers AI](#cloudflare-workers-ai): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/cloudflare-workers-ai",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T13:39:54.775534+00:00",
+    "first_alerted_at": "2026-12-27T13:40:21.185391+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Cloudflare Workers AI: free 10K neurons/day, OpenAI-compatible API",
+    "why": "A no-card free tier with an OpenAI-compatible endpoint and 25 open models, including gpt-oss-120b and Llama 4 Scout, callable straight from your code.",
+    "action": "Create a free account at `dash.cloudflare.com` (no card). Copy the 32-character Account ID from the dashboard sidebar. Create an API token at `dash.cloudflare.com/profile/api-tokens` with Account → Workers AI → Read. Point your OpenAI client at `https://api.cloudflare.com/client/v4/accounts/YOUR_ACC",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "10,000 Neurons/day free tier",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
