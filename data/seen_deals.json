@@ -28501,5 +28501,125 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "88a55bbb3cb3e056": {
+    "title": "command-r Free API / Developer Tier",
+    "url": "https://freellm.net/models/cohere/command-r",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T16:28:17.801472+00:00",
+    "first_alerted_at": "2026-12-27T16:28:45.657439+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Cohere: free command-r API tier, 20 RPM, 1,000 calls a month",
+    "why": "A no-card free key for a 128K-context tool-calling model, callable from the Cohere SDK or the OpenAI-compatible endpoint.",
+    "action": "Sign up at `dashboard.cohere.com` with email, Google or GitHub; no credit card needed. Open API Keys and generate a Trial key. Call `https://api.cohere.com/v2/chat` with model `command-r`, or point the OpenAI SDK at base URL `https://api.cohere.ai/compatibility/v1` with your key in `COHERE_API_KEY`.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier: 1,000 API calls/month, 20 RPM",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "dede19c284c392c9": {
+    "title": "command-r7b Free API / Developer Tier",
+    "url": "https://freellm.net/models/cohere/command-r7b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T16:28:17.801503+00:00",
+    "first_alerted_at": "2026-12-27T16:28:45.676646+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Cohere: free Command R7B API tier, 20 RPM, no card",
+    "why": "A no-credit-card Cohere trial key gives you a 128K-context, tool-calling model you can call from code, including through an OpenAI-compatible endpoint.",
+    "action": "Sign up at `dashboard.cohere.com` with email, Google or GitHub; no credit card is required. Open API Keys and generate a Trial key. Call the native endpoint `https://api.cohere.com/v2` with model `command-r7b`, or point the OpenAI SDK at `https://api.cohere.ai/compatibility/v1` with `COHERE_API_KEY`",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier, about 1,000 API calls/month",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "8bb3ab893b250403": {
+    "title": "command-a-218b Free API / Developer Tier",
+    "url": "https://freellm.net/models/cohere/command-a-218b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T16:28:17.801534+00:00",
+    "first_alerted_at": "2026-12-27T16:28:45.695642+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Cohere: free API tier for command-a-218b, 20 RPM",
+    "why": "A 128K-context, tool-calling model with a no-card trial key gives you a second free provider to fall back on when your main endpoint rate-limits.",
+    "action": "Sign up at `dashboard.cohere.com` with email, Google or GitHub; no credit card needed. Open API Keys and generate a Trial key. Call the native endpoint `https://api.cohere.com/v2/chat` with model `command-a-218b`, or point the OpenAI SDK at base URL `https://api.cohere.ai/compatibility/v1` with `COH",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free trial tier: ~1,000 API calls/month,",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "0cd77c976280e5f6": {
+    "title": "command-a-111b Free API / Developer Tier",
+    "url": "https://freellm.net/models/cohere/command-a-111b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T16:28:17.801565+00:00",
+    "first_alerted_at": "2026-12-27T16:28:45.714755+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Cohere: free API tier for Command A 111B, 20 RPM",
+    "why": "A 256K-context, tool-calling model with a no-card trial key you can call from code, either natively or through an OpenAI-compatible endpoint.",
+    "action": "Sign up at `dashboard.cohere.com` with email, Google or GitHub; no credit card needed. Open API Keys and generate a Trial key. Call `https://api.cohere.com/v2/chat` with model `command-a-111b`, or point the OpenAI SDK at `https://api.cohere.ai/compatibility/v1` with `COHERE_API_KEY`.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free trial tier, ~1,000 API calls/month,",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "fe0226afa63d6e50": {
+    "title": "aion-labs/aion-3.0-mini Free API / Developer Tier",
+    "url": "https://freellm.net/models/aion-labs/aion-labs-aion-3-0-mini",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T16:28:17.801606+00:00",
+    "first_alerted_at": "2026-12-27T16:28:45.733884+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Aion Labs: free API tier for aion-3.0-mini, 20K tokens/day",
+    "why": "A no-card free key gives you a 128K-context, tool-calling model you can call from code at 15 requests per minute.",
+    "action": "Sign up at aionlabs.ai with email; no credit card needed. Generate a key under API Keys in the dashboard. Point your client at base URL `https://api.aionlabs.ai/v1` with model `aion-labs-aion-3-0-mini`. Keep usage under 15 RPM and 20K tokens per day.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier: 15 RPM, 20K tokens/day",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
