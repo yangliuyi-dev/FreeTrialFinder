@@ -28741,5 +28741,125 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "34211d8bca25ce09": {
+    "title": "glm-4.5-flash Free API / Developer Tier",
+    "url": "https://freellm.net/models/z-ai-zhipu-ai/glm-4-5-flash",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T17:57:04.566520+00:00",
+    "first_alerted_at": "2026-12-27T17:57:28.762198+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Z AI: GLM-4.5-Flash free API tier, 128K context, OpenAI-compatible",
+    "why": "A free, OpenAI-compatible endpoint for a 128K-context reasoning model with tool calling, so it drops straight into existing SDK code or a coding agent.",
+    "action": "Sign up at `open.bigmodel.cn` (phone verification, no credit card). Create a key under User Center > API Keys. Set `ZHIPU_API_KEY` and point your client at base URL `https://open.bigmodel.cn/api/paas/v4` with model id `glm-4.5`. Expect a 1 concurrent request limit; if you lack a +86 phone, use `z-ai",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier: $0 per 1M input/output tokens",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "dca72551474fa231": {
+    "title": "glm-4.5-air Free API / Developer Tier",
+    "url": "https://freellm.net/models/z-ai-zhipu-ai/glm-4-5-air",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T17:57:04.566554+00:00",
+    "first_alerted_at": "2026-12-27T17:57:28.780696+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": false,
+    "headline": "Zhipu GLM-4.5-Air: free tier listed, but paid rates shown",
+    "why": "It is an OpenAI-compatible GLM endpoint with a 131K context and tool calling, but the listing's own pricing table shows per-token charges, so verify before relying on it as free.",
+    "action": "Sign up at `open.bigmodel.cn` (phone verification, no credit card) and create a key under User Center > API Keys. Point your client at base URL `https://open.bigmodel.cn/api/paas/v4` with model id `glm-4.5-air`. If you want a confirmed free model instead, use `GLM-4.7-Flash` (200K) or `GLM-4.6V-Flas",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_unsure"
+    ]
+  },
+  "5b1a7e5ff53391bc": {
+    "title": "poolside/laguna-xs-2.1 Free API / Developer Tier",
+    "url": "https://freellm.net/models/nvidia-nim/poolside-laguna-xs-2-1",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T17:57:04.566638+00:00",
+    "first_alerted_at": "2026-12-27T17:57:28.799157+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "NVIDIA NIM: free poolside/laguna-xs-2.1 API, 40 RPM",
+    "why": "A 262K-context coding model with tool calling and reasoning, free on an OpenAI-compatible endpoint you can point Cursor, Claude Code or your own backend at.",
+    "action": "Register a free account at `build.nvidia.com` (SMS verification, no card). Generate an `nvapi-...` key under Settings → API Keys and save it immediately. Set base URL `https://integrate.api.nvidia.com/v1` and model `poolside/laguna-xs-2.1`. If you get HTTP 403, click \"Try API\" on the model page once",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 262K context, up to 40 RP",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "43f0eb5645017021": {
+    "title": "moonshotai/kimi-k3.1-pro Free API / Developer Tier",
+    "url": "https://freellm.net/models/nvidia-nim/moonshotai-kimi-k3-1-pro",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T17:57:04.566680+00:00",
+    "first_alerted_at": "2026-12-27T17:57:28.817973+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "NVIDIA NIM: free API for Kimi K3.1 Pro, 1M context, 40 RPM",
+    "why": "A 1M-token reasoning model with tool calling on a free OpenAI-compatible key, no credit card, callable straight from your code or a CLI agent.",
+    "action": "Register a free NVIDIA Developer account at `build.nvidia.com` (no card, but SMS phone verification). Generate a key at `build.nvidia.com/settings/api-keys` and save the `nvapi-...` string immediately. If you get HTTP 403, click \"Try API\" once on the model card to activate the gated family. Point yo",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, up to 40 RPM",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "37d68b6e99deabc2": {
+    "title": "nvidia/nemotron-3.5-embed-1b Free API / Developer Tier",
+    "url": "https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-5-embed-1b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T17:57:04.566718+00:00",
+    "first_alerted_at": "2026-12-27T17:57:28.836653+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "NVIDIA NIM: free API tier for nemotron-3.5-embed-1b embeddings",
+    "why": "A free, OpenAI-compatible embedding endpoint with a 131K context is useful for RAG and semantic search without paying per token.",
+    "action": "Register a free NVIDIA Developer account at `build.nvidia.com` (phone verification, no card). Generate an `nvapi-...` key under Settings, API Keys and save it immediately. Point your client at base URL `https://integrate.api.nvidia.com/v1` with model id `nvidia/nemotron-3.5-embed-1b`. Call it from a",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, up to 40 RPM",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
