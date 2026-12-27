@@ -28261,5 +28261,125 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "b027c073bb4b6467": {
+    "title": "[Agnes AI](#agnes-ai): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/agnes-ai",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T15:00:22.939322+00:00",
+    "first_alerted_at": "2026-12-27T15:01:32.330792+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Agnes AI: free OpenAI-compatible API, 6 models, no card",
+    "why": "It is a no-card free tier with a drop-in OpenAI-compatible base URL, so you can point existing SDK code or a coding agent at it in minutes.",
+    "action": "Sign up at `agnes-ai.com` and create an API key. Set the base URL to `https://apihub.agnes-ai.com/v1` and export the key as `AGNES_AI_API_KEY`. Call `agnes-3.0-flash` or `agnes-2.5-flash` (256K context) for text; image and video models are capped at 2-100 RPM. Check quota rules at `https://agnes-ai.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "6 free models, 30 RPM free tier",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "bd13703a6a8100ca": {
+    "title": "[Aion Labs](#aion-labs): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/aion-labs",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T15:00:22.939361+00:00",
+    "first_alerted_at": "2026-12-27T15:01:32.346646+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Aion Labs: free API tier, 4 models, 20K tokens a day",
+    "why": "A no-card API key with 128K-context models and a daily token allowance is a cheap fallback endpoint for prototyping and coding agents.",
+    "action": "Sign up at aionlabs.ai with email; no credit card or phone needed. Generate a key under API Keys in the dashboard. Point your client at base URL `https://api.aionlabs.ai/v1` and use model `aion-labs/aion-3.0` (or `aion-labs/aion-3.0-mini` for speed). Stay under 15 RPM and 20K tokens per day. Note th",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier: 4 models, 15 RPM, 20K tok",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "2f3a711015ecc090": {
+    "title": "[Gonka Broker](#gonka-broker): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/gonka-broker",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T15:00:22.939393+00:00",
+    "first_alerted_at": "2026-12-27T15:01:32.362184+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Gonka Broker: free API key, 4 models, ~1M tokens/month",
+    "why": "A no-card key that gets you GLM-5.3-Flash and DeepSeek-V4-Flash at 400K context through a plain /v1/chat/completions endpoint, useful as a failover when your main free provider 429s.",
+    "action": "Sign up at `https://app.gonkabroker.com/signup` and copy the API key. Set the base URL to `https://proxy.gonkabroker.com/v1` and store the key as `GONKA_BROKER_API_KEY`. Start with model id `zai-org-glm-5-3-flash` or `deepseek-ai-deepseek-v4-flash-0731`; `baai-bge-m3` is the embedding model. Test wi",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "~1M tokens/month free across 4 models",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "5ae79fdf0fbfba66": {
+    "title": "[Z AI (Zhipu AI)](#z-ai-zhipu-ai): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/z-ai-zhipu-ai",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T15:00:22.939425+00:00",
+    "first_alerted_at": "2026-12-27T15:01:32.378082+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Zhipu Z AI: free GLM-4.7-Flash API, 200K context, no card",
+    "why": "A permanent free OpenAI-compatible endpoint with a 200K-context model and vision variant is a solid fallback or cheap default for coding agents and batch jobs.",
+    "action": "Sign up at `open.bigmodel.cn` (phone verification required, +86 number). Create a key under User Center, then API Keys. Point your OpenAI SDK at base URL `https://open.bigmodel.cn/api/paas/v4` with model `glm-4.7-flash` or `glm-4.6v-flash` for vision. Free tier allows 1 concurrent request. No Chines",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier: 7 GLM Flash models, 1 concurr",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "4fa1fa25ddbb3550": {
+    "title": "[LLM7.io](#llm7io): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/llm7-io",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T15:00:22.939456+00:00",
+    "first_alerted_at": "2026-12-27T15:01:32.393630+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "LLM7.io: free OpenAI-compatible API, 3 models, no card",
+    "why": "You get a free API key with no card that drops straight into the OpenAI SDK or any coding agent, with 128K–262K context models.",
+    "action": "Get a free token at `token.llm7.io` (no card, no phone). Set the base URL to `https://api.llm7.io/v1` and export your key as `LLM7_API_KEY`. Use a live model id such as `gpt-oss-20b`, `gemma4:31b` or `mistral-Nemo-Instruct-2407`. Point Cursor, Claude Code or the OpenAI SDK at that base URL. Expect 4",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier: 3 models, 128K–262K context, ",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
