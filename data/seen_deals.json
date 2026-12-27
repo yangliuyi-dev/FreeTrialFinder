@@ -28381,5 +28381,125 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "3e9baa38ca9ca0d4": {
+    "title": "[Chutes.ai](#chutesai): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/chutes-ai",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T15:32:18.078934+00:00",
+    "first_alerted_at": "2026-12-27T15:32:44.113104+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Chutes.ai: free OpenAI-compatible API, DeepSeek-R1 and Llama 3.1 70B",
+    "why": "It is a no-card free key for a reasoning model you can call from an OpenAI SDK client, with a 131K context window.",
+    "action": "Sign up at `chutes.ai` with email; no credit card is required. Generate an API key in the console. Point your OpenAI client at base URL `https://llm.chutes.ai/v1` and use model `deepseek-ai/DeepSeek-R1` or `meta-llama/Meta-Llama-3.1-70B-Instruct`. Store the key as `CHUTES_AI_API_KEY`. Expect communi",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 2 models, 131K context",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "eee92243240dc202": {
+    "title": "[Glhf.chat](#glhfchat): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/glhf-chat",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T15:32:18.078960+00:00",
+    "first_alerted_at": "2026-12-27T15:32:44.126701+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Glhf.chat: free OpenAI-compatible API, no card, no rate limits",
+    "why": "It is a no-card free key you can point any OpenAI SDK or coding agent at, with Llama 3.1 70B at 131K context and no published rate limit on free models.",
+    "action": "Sign up at glhf.chat with email; no credit card is required. Open API Keys and create a new key. Set the base URL to `https://glhf.chat/api/openai/v1` and use model `meta-llama/Meta-Llama-3.1-70B-Instruct` (or `mistralai/Mixtral-8x7B-Instruct-v0.1`). Store the key as `GLHF_CHAT_API_KEY` and test wit",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free unlimited tier on 2 models",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "859ee3c7945f051a": {
+    "title": "[Ollama Cloud](#ollama-cloud): Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/ollama-cloud",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T15:32:18.078987+00:00",
+    "first_alerted_at": "2026-12-27T15:32:44.140116+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Ollama Cloud: free API key, OpenAI-compatible endpoint, 2 models",
+    "why": "You get a no-card API key for hosted open models (deepseek-v4-pro, minimax-m3) through a standard OpenAI-compatible endpoint you can call from code or point a coding agent at.",
+    "action": "Create an account at `ollama.com` with email; no card needed. Generate a key at `ollama.com/settings/keys` and copy the Bearer token. Set base URL to `https://ollama.com/v1` (not `api.ollama.com`) and use model ids `deepseek-v4-pro:0813` or `minimax-m3`. Call it from a server or CLI, since browser C",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier: 2 models, 512K–1M context, no",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "ba01e6577519003e": {
+    "title": "[SiliconFlow](#siliconflow) CN/Global: Guide → Free API / Developer Tier",
+    "url": "https://freellm.net/providers/siliconflow",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T15:32:18.079018+00:00",
+    "first_alerted_at": "2026-12-27T15:32:44.153343+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "SiliconFlow: free OpenAI-compatible API tier, 1,000 RPM",
+    "why": "You get a real sk- key and an OpenAI-compatible endpoint for permanently free small models, with no card and no expiry.",
+    "action": "Sign up at `cloud.siliconflow.com` (global) or `cloud.siliconflow.cn` (China, needs a Chinese phone number). Open API Keys at `/account/ak` and create an `sk-...` key. Set the base URL to `https://api.siliconflow.com/v1` for global keys or `https://api.siliconflow.cn/v1` for CN keys; keys are not in",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Permanently free <=9B models at 1,000 RP",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "944f5ac16b6afc34": {
+    "title": "command-r7b-arabic Free API / Developer Tier",
+    "url": "https://freellm.net/models/cohere/command-r7b-arabic",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T15:32:18.079440+00:00",
+    "first_alerted_at": "2026-12-27T15:32:44.167209+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Cohere: free API tier for command-r7b-arabic, 20 RPM",
+    "why": "A no-card trial key gives you a 128K-context, tool-calling model you can call from code, including through an OpenAI-compatible endpoint.",
+    "action": "Sign up at `dashboard.cohere.com` with email, Google or GitHub; no credit card is needed. Open API Keys and generate a Trial key. Call the native endpoint `https://api.cohere.com/v2/chat` with model `command-r7b-arabic`, or point an OpenAI client at base URL `https://api.cohere.ai/compatibility/v1` ",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier, 1,000 API calls/month, 20 RPM",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
