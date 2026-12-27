@@ -29461,5 +29461,101 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "3cc84eacbe8d91b0": {
+    "title": "Show HN: Mistral 5 Nano (58tok/s) and Flash (8.7 tok/s) on a 48 GB Mac",
+    "url": "https://github.com/blaneart/chatporteur",
+    "source": "hacker_news",
+    "provider": "Mistral",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T22:35:29+00:00",
+    "first_alerted_at": "2026-12-27T22:27:08.868482+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_mistral",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
+  },
+  "7497e375c926fb90": {
+    "title": "SoftBank pauses SB Energy IPO, casting doubt on $500B Ohio AI data center",
+    "url": "https://news.ycombinator.com/item?id=51050933",
+    "source": "hacker_news",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T16:17:03+00:00",
+    "first_alerted_at": "2026-12-27T22:27:08.903192+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$500",
+    "reasons": [
+      "mentions_openai",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
+  },
+  "98f72cdfed67783e": {
+    "title": "Show HN: Coding with local model on 16GB MacBook (Qwen4 in VisualJJ)",
+    "url": "https://news.ycombinator.com/item?id=51051134",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T16:37:16+00:00",
+    "first_alerted_at": "2026-12-27T22:27:08.943063+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
+  },
+  "133f3c9693a2a4ab": {
+    "title": "Ask HN: What have you made with Claude this week?",
+    "url": "https://news.ycombinator.com/item?id=51043990",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-24T23:10:42+00:00",
+    "first_alerted_at": "2026-12-27T22:27:08.973223+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
