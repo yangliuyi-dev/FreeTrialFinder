@@ -29677,5 +29677,125 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "aae5e763741b50fb": {
+    "title": "qwen3.8-27b Free API / Developer Tier",
+    "url": "https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-8-27b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T00:41:15.853411+00:00",
+    "first_alerted_at": "2026-12-28T00:41:35.355794+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OVHcloud: free Qwen3.8-27B API, OpenAI-compatible, 2 RPM",
+    "why": "A 262K-context vision model with tool calling you can point any OpenAI SDK or coding agent at, with no card and no signup for the anonymous tier.",
+    "action": "Go to `https://endpoints.ai.cloud.ovh.net` and create an API key (no credit card needed; anonymous requests also work at 2 RPM). Set the base URL to `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` and the model to `qwen3.8-27b`. Store the key as `OVHCLOUD_AI_ENDPOINTS_API_KEY` and test with a cha",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 2 RPM anonymous",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "37299938f027eb22": {
+    "title": "qwen3.6-27b Free API / Developer Tier",
+    "url": "https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-6-27b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T00:41:15.853455+00:00",
+    "first_alerted_at": "2026-12-28T00:41:35.372264+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OVHcloud: free Qwen3.6-27B API, 262K context, 2 RPM",
+    "why": "It is a no-card, OpenAI-compatible endpoint for a 262K-context vision model you can call from your own code today.",
+    "action": "Go to `https://endpoints.ai.cloud.ovh.net` and create an API key (no credit card needed; anonymous tier also works). Point your OpenAI client at base URL `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` with model `qwen3.6-27b`. Store the key as `OVHCLOUD_AI_ENDPOINTS_API_KEY`. Expect roughly 2 re",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 2 RPM anonymous",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "0446b51c41326ed2": {
+    "title": "qwen3.5-9b Free API / Developer Tier",
+    "url": "https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-5-9b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T00:41:15.853498+00:00",
+    "first_alerted_at": "2026-12-28T00:41:35.389026+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OVHcloud: free Qwen3.5-9B API, 262K context, 2 RPM anonymous",
+    "why": "You get an OpenAI-compatible endpoint for a 262K-context model with tool calling and vision, no credit card needed, so it drops straight into existing SDK code.",
+    "action": "Go to `endpoints.ai.cloud.ovh.net` and create an OVHcloud account to get a token (the anonymous tier works without registering, at 2 RPM). Point your client at base URL `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` and model id `qwen3.5-9b`. Store the key as `OVHCLOUD_AI_ENDPOINTS_API_KEY` and ",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 2 RPM anonymous, 262K con",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "367957be006ac0d3": {
+    "title": "qwen3.5-397b-a17b Free API / Developer Tier",
+    "url": "https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-5-397b-a17b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T00:41:15.853542+00:00",
+    "first_alerted_at": "2026-12-28T00:41:35.406155+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OVHcloud: free Qwen3.5-397B-A17B API, OpenAI-compatible, 2 RPM",
+    "why": "A 262K-context multimodal model with tool calling and reasoning, callable from your own code with no card and no signup for the anonymous tier.",
+    "action": "Point your OpenAI client at `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` and use model id `qwen3.5-397b-a17b`. For the anonymous tier, send requests without a key; for higher limits, create an OVHcloud account at `endpoints.ai.cloud.ovh.net` and set `OVHCLOUD_AI_ENDPOINTS_API_KEY`. Expect roug",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 2 RPM anonymous, 262K con",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "c7effbfcd644ef48": {
+    "title": "gpt-oss-120b Free API / Developer Tier",
+    "url": "https://freellm.net/models/ovhcloud-ai-endpoints/gpt-oss-120b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T00:41:15.853583+00:00",
+    "first_alerted_at": "2026-12-28T00:41:35.422720+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "OVHcloud: free gpt-oss-120b API, OpenAI-compatible, 2 RPM",
+    "why": "You get a 131K-context reasoning model with tool calling behind a standard OpenAI endpoint, no card needed, so it drops straight into Cline, Aider or a script.",
+    "action": "Go to `https://endpoints.ai.cloud.ovh.net` and create an API key (no credit card). Point your client at base URL `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` with model id `gpt-oss-120b`. Store the key as `OVHCLOUD_AI_ENDPOINTS_API_KEY`. Expect roughly 2 requests per minute on the anonymous ti",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 2 RPM anonymous",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
