@@ -30181,5 +30181,30 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "79dff1e7a60b63cc": {
+    "title": "Qwen3-Embedding-8B Free API / Developer Tier",
+    "url": "https://freellm.net/models/amd/qwen3-embedding-8b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T12:45:50.784799+00:00",
+    "first_alerted_at": "2026-12-28T12:46:05.331745+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "AMD Radeon Cloud: free Qwen3-Embedding-8B API, 1 credit/day",
+    "why": "A no-card OpenAI-compatible embeddings endpoint you can call from a RAG or search pipeline, though the daily quota is small.",
+    "action": "Sign up at `https://developer.amd.com.cn/radeon/tokenfactory` with phone and email; no card needed. Redeem the free credits once in Token Factory, then create an `rc-` API key. Point your OpenAI SDK at base URL `https://developer.amd.com.cn/radeon/api/v1` with model `Qwen3-Embedding-8B`. Call it fro",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "5 credits/day for the first 14 days, the",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_keep"
+    ]
   }
 }
