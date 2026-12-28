@@ -29917,5 +29917,125 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "cf7407aedc32b5fd": {
+    "title": "gemma4:31b Free API / Developer Tier",
+    "url": "https://freellm.net/models/llm7-io/gemma4-31b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T02:48:54.078314+00:00",
+    "first_alerted_at": "2026-12-28T02:49:17.338553+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "LLM7.io: free Gemma 4 31B API, 262K context, no card",
+    "why": "It is a zero-cost OpenAI-compatible endpoint for a 31B model with 262K context, tool calling and vision, so it can drop straight into an existing SDK client or coding agent.",
+    "action": "Get a free token at `https://token.llm7.io` (no credit card). Point your client at base URL `https://api.llm7.io/v1` with model id `gemma4:31b` and header `Authorization: Bearer $LLM7_API_KEY`. Test with a chat completions call before wiring it into an agent; anonymous access is rate-limited, so reg",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, $0 per 1M input and outpu",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "78051a847b6531a8": {
+    "title": "gpt-oss:20b Free API / Developer Tier",
+    "url": "https://freellm.net/models/llm7-io/gpt-oss-20b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T02:48:54.078366+00:00",
+    "first_alerted_at": "2026-12-28T02:49:17.363581+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "LLM7.io: free API key, OpenAI-compatible gpt-oss endpoint",
+    "why": "A no-card free token gives you a drop-in OpenAI-compatible endpoint for a 131K-context reasoning model you can call from code.",
+    "action": "Get a free token at `token.llm7.io`. Set base URL `https://api.llm7.io/v1` and send `Authorization: Bearer $LLM7_API_KEY`. Use model id `gpt-oss` (slug `gpt-oss-20b`). Check live status first: the catalog rotates and this listing currently shows unavailable.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, no credit card",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "4ac9b95fd00b38aa": {
+    "title": "deepseek-ai/DeepSeek-R1 Free API / Developer Tier",
+    "url": "https://freellm.net/models/chutes-ai/deepseek-ai-deepseek-r1",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T02:48:54.078480+00:00",
+    "first_alerted_at": "2026-12-28T02:49:17.388206+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Chutes.ai: free DeepSeek-R1 API, OpenAI-compatible, no card",
+    "why": "A 131K-context reasoning model you can call from code with a plain OpenAI SDK client and no billing details.",
+    "action": "Sign up at `chutes.ai` with email; no credit card is required. Open API Keys and generate a key. Point your OpenAI client at base URL `https://llm.chutes.ai/v1` (the setup guide also lists `https://api.chutes.ai/v1`) and model `deepseek-ai/DeepSeek-R1`. Store the key as `CHUTES_AI_API_KEY`. Expect c",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, community-powered with no",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "82ee99e7dd19971e": {
+    "title": "meta-llama/Meta-Llama-3.1-70B-Instruct Free API / Developer Tier",
+    "url": "https://freellm.net/models/chutes-ai/meta-llama-meta-llama-3-1-70b-instruct",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T02:48:54.078534+00:00",
+    "first_alerted_at": "2026-12-28T02:49:17.412937+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Chutes.ai: free OpenAI-compatible API for Llama 3.1 70B",
+    "why": "A no-card free key for a 131K-context, tool-calling model that drops straight into any OpenAI SDK client or coding agent.",
+    "action": "Sign up at `chutes.ai` with email; no credit card is needed. Generate a key under API Keys. Point your client at base URL `https://llm.chutes.ai/v1` (the setup guide also lists `https://api.chutes.ai/v1`) and model `meta-llama/Meta-Llama-3.1-70B-Instruct`. Store the key as `CHUTES_AI_API_KEY`. Expec",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 131K context, 8K max outp",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "954c04ff737aada2": {
+    "title": "meta-llama/Meta-Llama-3.1-70B-Instruct Free API / Developer Tier",
+    "url": "https://freellm.net/models/glhf-chat/meta-llama-meta-llama-3-1-70b-instruct-2",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T02:48:54.078597+00:00",
+    "first_alerted_at": "2026-12-28T02:49:17.437647+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Glhf.chat: free Llama 3.1 70B API, OpenAI-compatible, no card",
+    "why": "A 131K-context model with tool calling you can point any OpenAI SDK or coding agent at, with no card and no per-token bill on the free models.",
+    "action": "Sign up at glhf.chat with email; no credit card is needed. Create an API key in the API Keys section. Set the base URL to `https://glhf.chat/api/openai/v1` and the model to `meta-llama/Meta-Llama-3.1-70B-Instruct`. Export the key as `GLHF_CHAT_API_KEY` and call it with the OpenAI SDK.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, unlimited for free models",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
