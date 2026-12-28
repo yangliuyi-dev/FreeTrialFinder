@@ -30037,5 +30037,125 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "1069fbfa5a8248b9": {
+    "title": "mistralai/Mixtral-8x7B-Instruct-v0.1 Free API / Developer Tier",
+    "url": "https://freellm.net/models/glhf-chat/mistralai-mixtral-8x7b-instruct-v0-1",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T03:49:20.884123+00:00",
+    "first_alerted_at": "2026-12-28T03:49:43.398813+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Glhf.chat: free Mixtral 8x7B API, OpenAI-compatible, no card",
+    "why": "A no-card free key with an OpenAI-style base URL drops straight into your SDK, Cline or Aider config as a spare endpoint.",
+    "action": "Sign up at glhf.chat with email; no credit card is needed. Create a key under API Keys. Point your client at base URL `https://glhf.chat/api/openai/v1` with model `mistralai/Mixtral-8x7B-Instruct-v0.1` and store the key as `GLHF_CHAT_API_KEY`. Expect free-tier rate limits despite the \"unlimited for ",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, unlimited requests on fre",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "f0f7e47b0c47beff": {
+    "title": "deepseek-v4-pro:0813 Free API / Developer Tier",
+    "url": "https://freellm.net/models/ollama-cloud/deepseek-v4-pro",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T03:49:20.884162+00:00",
+    "first_alerted_at": "2026-12-28T03:49:43.418604+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Ollama Cloud: free deepseek-v4-pro API, 1M context",
+    "why": "A 1M-context reasoning model with tool calling on a free, no-card OpenAI-compatible endpoint drops straight into Cursor, OpenCode or Claude Code.",
+    "action": "Register at `ollama.com` with email (no card needed). Create a key under Settings, API Keys at `ollama.com/settings/keys`. Point your client at base URL `https://ollama.com/v1` (not api.ollama.com) with model `deepseek-v4-pro:0813`. Call from a backend or CLI, not a browser, since CORS is blocked. W",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, session/weekly limits unp",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "3e098f0e21864e5e": {
+    "title": "minimax-m3 Free API / Developer Tier",
+    "url": "https://freellm.net/models/ollama-cloud/minimax-m3",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T03:49:20.884194+00:00",
+    "first_alerted_at": "2026-12-28T03:49:43.437738+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Ollama Cloud: free minimax-m3 API, 512K context, OpenAI-compatible",
+    "why": "A 512K-context multimodal model with tool calling and reasoning, callable from code through an OpenAI-style endpoint with no card required.",
+    "action": "Register at `ollama.com` (no credit card needed for a key). Create a key under Settings, API Keys at `ollama.com/settings/keys`. Point your client at base URL `https://ollama.com/v1` with model id `minimax-m3`. Call it from a backend or CLI agent, not the browser (CORS is blocked). Watch for HTTP 40",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 512K context / 131K max o",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "1058b81771dbf926": {
+    "title": "tencent/Hunyuan-MT-7B Free API / Developer Tier",
+    "url": "https://freellm.net/models/siliconflow/tencent-hunyuan-mt-7b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T03:49:20.884250+00:00",
+    "first_alerted_at": "2026-12-28T03:49:43.460493+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "SiliconFlow: free API tier for tencent/Hunyuan-MT-7B",
+    "why": "A permanently free, OpenAI-compatible translation model with no balance deduction means you can wire it into code or an IDE without spending credits.",
+    "action": "Sign up at `cloud.siliconflow.com` (global) or `cloud.siliconflow.cn` (China, needs a Chinese phone number). Create a key under API Keys (`/account/ak`) and copy the `sk-...` value. Set base URL to `https://api.siliconflow.com/v1` for global keys or `https://api.siliconflow.cn/v1` for .cn keys. Call",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier, up to 1,000 RPM and 50K TPM",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "cb7bdcb78a51fc6b": {
+    "title": "XingChenAGI/Xing4.0-29B Free API / Developer Tier",
+    "url": "https://freellm.net/models/siliconflow/xingchenagi-xing4-0-29b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T03:49:20.884285+00:00",
+    "first_alerted_at": "2026-12-28T03:49:43.741299+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "SiliconFlow: free API for Xing4.0-29B, OpenAI-compatible",
+    "why": "Adds a free 29B text model you can call from code through an OpenAI-style endpoint, with no card needed on the global console.",
+    "action": "Sign up at `cloud.siliconflow.com` (global) or `cloud.siliconflow.cn` (China, needs a Chinese phone). Create an `sk-...` key under API Keys. Set base URL `https://api.siliconflow.com/v1` and model `xingchenagi-xing4-0-29b`. If a call returns 403, switch to a permanently free <=9B model or complete r",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier (14 RMB welcome credits on",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
