@@ -30157,5 +30157,29 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "de53eb772a812aaf": {
+    "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+    "url": "https://news.ycombinator.com/item?id=51083576",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T08:02:03+00:00",
+    "first_alerted_at": "2026-12-28T08:40:29.865012+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
