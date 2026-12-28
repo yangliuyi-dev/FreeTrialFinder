@@ -29797,5 +29797,125 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "2c9f15270fa9d9eb": {
+    "title": "agnes-video-2.5-flash Free API / Developer Tier",
+    "url": "https://freellm.net/models/agnes-ai/agnes-video-2-5-flash",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T01:58:29.412995+00:00",
+    "first_alerted_at": "2026-12-28T01:58:46.603022+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Agnes AI: free OpenAI-compatible API for agnes-video-2.5-flash",
+    "why": "A no-card free tier for a video model you can call from code through an OpenAI-style SDK, useful for cheap text-to-video experiments.",
+    "action": "Sign up at `agnes-ai.com` and generate an API key. Set it as `AGNES_AI_API_KEY`. Point your OpenAI client at base URL `https://apihub.agnes-ai.com/v1` with model id `agnes-video-2.5-flash`. Expect a 2 RPM free-tier cap and check the token plan page for quota rules.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 2 RPM",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "f69f3cc28cdc9a3a": {
+    "title": "agnes-3.0-flash Free API / Developer Tier",
+    "url": "https://freellm.net/models/agnes-ai/agnes-3-0-flash",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T01:58:29.413022+00:00",
+    "first_alerted_at": "2026-12-28T01:58:46.619426+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Agnes AI: free agnes-3.0-flash API, 256K context, 30 RPM",
+    "why": "It is a no-card free tier on an OpenAI-compatible endpoint with 256K context, 64K output and tool calling, so it can drop straight into existing SDK code as a fallback model.",
+    "action": "Sign up at `agnes-ai.com` and generate an API key (no credit card). Check the quota rules at `https://agnes-ai.com/zh-Hans/docs/tokenplan`. Point your OpenAI client at base URL `https://apihub.agnes-ai.com/v1` with model id `agnes-3.0-flash` and key in `AGNES_AI_API_KEY`. Test with `curl -X POST \"ht",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier: $0 per 1M input/output tokens",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "92d9e4fcc392c676": {
+    "title": "agnes-2.5-flash Free API / Developer Tier",
+    "url": "https://freellm.net/models/agnes-ai/agnes-2-5-flash",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T01:58:29.413047+00:00",
+    "first_alerted_at": "2026-12-28T01:58:46.636700+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Agnes AI: free agnes-2.5-flash API, 256K context, 30 RPM",
+    "why": "A no-card free tier on a 256K-context model with tool calling and vision, exposed as an OpenAI-compatible endpoint you can point any SDK at.",
+    "action": "Sign up at `agnes-ai.com` and generate an API key (no credit card needed). Set the base URL to `https://apihub.agnes-ai.com/v1` and the model id to `agnes-2.5-flash`. Store the key as `AGNES_AI_API_KEY` and call `/chat/completions` with the OpenAI SDK. Check the provider's quota rules at `https://ag",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, $0 per 1M input/output to",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "4da708e51fc20d60": {
+    "title": "agnes-image-2.1-flash Free API / Developer Tier",
+    "url": "https://freellm.net/models/agnes-ai/agnes-image-2-1-flash",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T01:58:29.413073+00:00",
+    "first_alerted_at": "2026-12-28T01:58:46.653313+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Agnes AI: free OpenAI-compatible API for agnes-image-2.1-flash",
+    "why": "A no-card free key on an OpenAI-style endpoint gives you image generation you can call straight from code, with a 30 RPM ceiling.",
+    "action": "Sign up at `agnes-ai.com` and generate an API key. Set the base URL to `https://apihub.agnes-ai.com/v1` and the model to `agnes-image-2.1-flash`. Store the key as `AGNES_AI_API_KEY` and call `/chat/completions` with the OpenAI SDK. Check the quota rules at `https://agnes-ai.com/zh-Hans/docs/tokenpla",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 30 RPM (1K)",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "6129d0c5e6734e18": {
+    "title": "agnes-image-2.0-flash Free API / Developer Tier",
+    "url": "https://freellm.net/models/agnes-ai/agnes-image-2-0-flash",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T01:58:29.413098+00:00",
+    "first_alerted_at": "2026-12-28T01:58:46.669643+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Agnes AI: free OpenAI-compatible API for agnes-image-2.0-flash",
+    "why": "A no-card free tier with an OpenAI-style endpoint means you can call an image model straight from the SDK you already use.",
+    "action": "Sign up at `agnes-ai.com` and generate an API key. Set the base URL to `https://apihub.agnes-ai.com/v1` and the model to `agnes-image-2.0-flash`. Store the key as `AGNES_AI_API_KEY`. Check the RPM and quota rules at `https://agnes-ai.com/zh-Hans/docs/tokenplan` before relying on it.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier, 30 RPM (1K)",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
