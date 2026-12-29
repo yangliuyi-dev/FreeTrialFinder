@@ -30254,5 +30254,80 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "69d02d2f7d371721": {
+    "title": "Show HN: Sales Agent Benchmark – SWE-Bench for sales AI agents (open source)",
+    "url": "https://sales-agent-benchmarks.fly.dev/benchmark",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-02-09T16:05:55+00:00",
+    "first_alerted_at": "2026-12-29T15:40:45.400256+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
+  },
+  "9427a6a26cc39a5b": {
+    "title": "Share What You're Working On",
+    "url": "https://news.ycombinator.com/item?id=45455659",
+    "source": "hacker_news",
+    "provider": "OpenRouter",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2025-10-02T21:15:27+00:00",
+    "first_alerted_at": "2026-12-29T15:40:45.423426+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_openrouter",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
+  },
+  "967e152bd69d2ca8": {
+    "title": "Show HN: Open-source and free changelogs generator",
+    "url": "https://changelogs.ai/",
+    "source": "hacker_news",
+    "provider": "OpenRouter",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2025-09-02T08:43:32+00:00",
+    "first_alerted_at": "2026-12-29T15:40:45.447071+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_openrouter",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
