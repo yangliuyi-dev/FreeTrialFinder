@@ -30377,5 +30377,29 @@
       "mentions_ide_tools",
       "agent_reject"
     ]
+  },
+  "59bb4840fdf7274d": {
+    "title": "To Serve Man: It's a Cookbook",
+    "url": "https://news.ycombinator.com/item?id=51110567",
+    "source": "hacker_news",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-29T21:43:30+00:00",
+    "first_alerted_at": "2026-12-29T22:28:15.024077+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_ide_tools",
+      "agent_reject"
+    ]
   }
 }
