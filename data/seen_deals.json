@@ -30329,5 +30329,29 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "5255142f85b7df42": {
+    "title": "Ask HN: Recent influx of Codex-authored PRs for small open source projects?",
+    "url": "https://news.ycombinator.com/item?id=51105481",
+    "source": "hacker_news",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-29T15:54:00+00:00",
+    "first_alerted_at": "2026-12-29T16:40:48.792246+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_openai",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
