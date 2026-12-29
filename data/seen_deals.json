@@ -30241,7 +30241,7 @@
     "discovered_at": "2026-12-29T11:39:36.413844+00:00",
     "first_alerted_at": "2026-12-29T11:39:45.312854+00:00",
     "route": "digest",
-    "sent_at": null,
+    "sent_at": "2026-12-29T12:45:32.200393+00:00",
     "verified": true,
     "headline": "Cloudflare Workers AI: free tier for qwen3.8-27b, 10k Neurons/day",
     "why": "A 27B reasoning and tool-calling model you can call from code on a no-card free tier, with an OpenAI-compatible endpoint and 4K output.",
