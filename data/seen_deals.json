@@ -30353,5 +30353,29 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "e0be3ac2a70c6ed2": {
+    "title": "Show HN: Stylus – agentic vector graphics editor",
+    "url": "https://stylus.dev/",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-24T16:58:31+00:00",
+    "first_alerted_at": "2026-12-29T20:35:58.102957+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_ide_tools",
+      "agent_reject"
+    ]
   }
 }
