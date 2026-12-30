@@ -30425,5 +30425,54 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "1157e81993eefda4": {
+    "title": "Particle AI: Particle-1 (free) Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/particle-ai-particle-1",
+    "source": "github_curated",
+    "provider": "OpenRouter",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-30T11:35:15.288265+00:00",
+    "first_alerted_at": "2026-12-30T11:35:29.232488+00:00",
+    "route": "digest",
+    "sent_at": "2026-12-30T11:35:29.618039+00:00",
+    "verified": true,
+    "headline": "OpenRouter: Particle-1 free API, 1M context, 50 req/day",
+    "why": "A 1M-context reasoning and tool-calling model you can call from code for free, with no credit card needed to get a key.",
+    "action": "Create a free account at `openrouter.ai` (Google, GitHub or email; no card). In Settings, open `openrouter.ai/settings/privacy` and enable \"Enable free endpoints that may publish prompts\", otherwise :free calls return 404. Generate a key at `openrouter.ai/settings/keys` (`sk-or-v1-...`) and optional",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier: $0 per 1M tokens, 20 RPM,",
+    "reasons": [
+      "mentions_openrouter",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_keep"
+    ]
+  },
+  "083a74317dbb62ff": {
+    "title": "nvidia/nemotron-3.5-lightning:free Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/nvidia-nemotron-3-5-lightning",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-30T11:35:15.290248+00:00",
+    "first_alerted_at": "2026-12-30T11:35:29.256995+00:00",
+    "route": "digest",
+    "sent_at": "2026-12-30T11:35:29.618039+00:00",
+    "verified": true,
+    "headline": "OpenRouter: Nemotron 3.5 Lightning free API, 1M context",
+    "why": "A 1M-context reasoning model with tool calling on a free OpenAI-compatible endpoint, so you can call it from code without paying.",
+    "action": "Create a free account at openrouter.ai (no card needed). In Settings → Privacy, enable \"Enable free endpoints that may publish prompts\" or :free calls return 404. Generate a key at openrouter.ai/settings/keys and export it as `OPENROUTER_API_KEY`. Call `https://openrouter.ai/api/v1/chat/completions`",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier: 50 requests/day (1,000/da",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
