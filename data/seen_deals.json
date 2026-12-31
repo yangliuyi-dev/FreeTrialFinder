@@ -30524,5 +30524,29 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "ceefb8151dccb115": {
+    "title": "crux-alpha-free Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/crux-alpha-free",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-31T12:05:09.931462+00:00",
+    "first_alerted_at": "2026-12-31T12:05:27.658458+00:00",
+    "route": "digest",
+    "sent_at": "2026-12-31T12:05:27.946310+00:00",
+    "verified": true,
+    "headline": "OpenCode Zen: free crux-alpha-free API, 1M context",
+    "why": "It is a no-card free tier on an OpenAI-compatible endpoint, so you can point an existing SDK or coding agent at it in minutes.",
+    "action": "Sign in at `opencode.ai/auth` and create a workspace account (no billing card needed). Create an API key in the workspace Keys section and export it as `OPENCODE_API_KEY`. Point your OpenAI-compatible client at base URL `https://opencode.ai/zen/v1` with model `crux-alpha-free`. Send calls from a ser",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, $0 per 1M tokens",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
