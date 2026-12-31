@@ -30548,5 +30548,30 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "4d2a3616c4a4e41d": {
+    "title": "Show HN: Genealogy MCP to search and retrieve 1.4B historical records",
+    "url": "https://novag3.com/",
+    "source": "hacker_news",
+    "provider": "General AI",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-31T17:48:04+00:00",
+    "first_alerted_at": "2026-12-31T18:05:24.261424+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_credits_tokens",
+      "has_promo_code",
+      "agent_reject"
+    ]
   }
 }
