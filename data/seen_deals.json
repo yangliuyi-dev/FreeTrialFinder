@@ -30499,5 +30499,30 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "8962cbf6577f6c3c": {
+    "title": "Tell HN: Google took 2k Colab units from my AI Ultra account overnight",
+    "url": "https://news.ycombinator.com/item?id=51129320",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-31T06:25:56+00:00",
+    "first_alerted_at": "2026-12-31T06:53:38.234708+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "90 days",
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
