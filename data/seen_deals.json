@@ -30474,5 +30474,30 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "e4226e2ac44eba4a": {
+    "title": "The state of Rust LLM inference",
+    "url": "https://news.ycombinator.com/item?id=51128386",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-31T03:48:26+00:00",
+    "first_alerted_at": "2026-12-31T04:47:31.148519+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
