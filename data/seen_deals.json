@@ -30624,5 +30624,53 @@
       "has_promo_code",
       "agent_reject"
     ]
+  },
+  "dd530910cd483596": {
+    "title": "particle-ai/particle-1:free Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/particle-ai-particle-1",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-01T12:04:10.039287+00:00",
+    "first_alerted_at": "2027-01-01T12:04:30.363452+00:00",
+    "route": "digest",
+    "sent_at": "2027-01-01T12:04:30.631283+00:00",
+    "verified": true,
+    "headline": "OpenRouter: free Particle-1 API, 1M context, 50 req/day",
+    "why": "A 1M-context agentic coding model with tool calling and JSON mode, callable from any OpenAI-compatible client at zero cost.",
+    "action": "Create a free account at `openrouter.ai` (no card needed). In Settings → Privacy, enable \"Enable free endpoints that may publish prompts\" or :free calls return 404. Generate a key in Settings → Keys (`sk-or-v1-...`), optionally capped at $0 credit. Point your client at base URL `https://openrouter.a",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier: 20 RPM, 50 requests/day (",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "00778629844bd55d": {
+    "title": "agnes-3.1-flash Free API / Developer Tier",
+    "url": "https://freellm.net/models/agnes-ai/agnes-3-1-flash",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-01T12:04:10.040466+00:00",
+    "first_alerted_at": "2027-01-01T12:04:30.380302+00:00",
+    "route": "digest",
+    "sent_at": "2027-01-01T12:04:30.631283+00:00",
+    "verified": true,
+    "headline": "Agnes AI: free agnes-3.1-flash API, 256K context, 30 RPM",
+    "why": "A no-card free tier with a 256K context window and OpenAI-compatible endpoint is a usable fallback model for coding agents and batch jobs.",
+    "action": "Sign up at `agnes-ai.com` and check the token plan limits at `https://agnes-ai.com/zh-Hans/docs/tokenplan`. Generate an API key and export it as `AGNES_AI_API_KEY`. Point your OpenAI client at base URL `https://apihub.agnes-ai.com/v1` with model id `agnes-3.1-flash`. Test with `curl -X POST \"https:/",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, 30 RPM, 256K context / 64",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
