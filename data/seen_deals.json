@@ -30597,5 +30597,32 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "129496dad8405ab0": {
+    "title": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
+    "url": "https://agenthire.cc",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 100,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2027-01-01T05:48:28+00:00",
+    "first_alerted_at": "2027-01-01T05:50:39.294713+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$0.25",
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_api_endpoints",
+      "mentions_ide_tools",
+      "mentions_credits_tokens",
+      "has_promo_code",
+      "agent_reject"
+    ]
   }
 }
