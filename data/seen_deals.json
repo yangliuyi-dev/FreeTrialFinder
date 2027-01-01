@@ -30720,5 +30720,54 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "745d43d9b57a8385": {
+    "title": "Ask HN: What would you do with $1M in OpenAI API credits?",
+    "url": "https://news.ycombinator.com/item?id=51150027",
+    "source": "hacker_news",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-01T18:23:28+00:00",
+    "first_alerted_at": "2027-01-01T18:43:36.847601+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$1",
+    "reasons": [
+      "mentions_openai",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
+  },
+  "14650b3d8434066d": {
+    "title": "Show HN: Tico – Run Autonomous Companies",
+    "url": "https://tico.dev/",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-01T18:01:23+00:00",
+    "first_alerted_at": "2027-01-01T18:43:36.871234+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "Tico: open-source agent org chart, bring your own API key",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$100",
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
