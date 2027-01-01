@@ -30769,5 +30769,30 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "733e786e68d8c3d5": {
+    "title": "Show HN: Reverse engineering bet365's bytecode VM and integrity header in Rust",
+    "url": "https://github.com/0xARYA/bet365-solver",
+    "source": "hacker_news",
+    "provider": "General AI",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-01T21:12:40+00:00",
+    "first_alerted_at": "2027-01-01T22:01:19.578991+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_credits_tokens",
+      "has_promo_code",
+      "agent_reject"
+    ]
   }
 }
