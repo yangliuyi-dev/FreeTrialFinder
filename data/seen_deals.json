@@ -30696,5 +30696,29 @@
       "mentions_api_endpoints",
       "agent_reject"
     ]
+  },
+  "173380098e421eae": {
+    "title": "Ask HN: Would you buy your own slop?",
+    "url": "https://news.ycombinator.com/item?id=51148198",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-01T16:09:09+00:00",
+    "first_alerted_at": "2027-01-01T16:13:41.232667+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "$300",
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
