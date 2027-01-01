@@ -30672,5 +30672,29 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "d74df181004fa7cb": {
+    "title": "OpenRouter: How It Detects Agentic API Traffic - Briefs Finance",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRFZ1OFNKMHA5ckdPOUpNNHFHR3g2NWkxVWVGNlZ3SEViSVFzdWl0SDFyTWtDVGxwVmVSM0xGVEJCM2d4cDVjTUxiSld4WjFFdU5PbFUtdXczUXg2cUhrVWRNYkdDUDBRV3pHdWl2OUlRd2FwdTdXemZlejRaWm9ORGNn?oc=5",
+    "source": "google_news",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-12T08:00:00+00:00",
+    "first_alerted_at": "2027-01-01T13:28:55.040564+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_openrouter",
+      "mentions_api_endpoints",
+      "agent_reject"
+    ]
   }
 }
