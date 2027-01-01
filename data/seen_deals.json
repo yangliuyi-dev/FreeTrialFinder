@@ -30573,5 +30573,29 @@
       "has_promo_code",
       "agent_reject"
     ]
+  },
+  "c64bcd1866c65904": {
+    "title": "40k ChatGPT credits vanished eight hours before the end of 2026",
+    "url": "https://news.ycombinator.com/item?id=51140704",
+    "source": "hacker_news",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-01T00:19:34+00:00",
+    "first_alerted_at": "2027-01-01T00:54:34.970464+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_openai",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
