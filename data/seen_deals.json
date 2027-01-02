@@ -30992,5 +30992,126 @@
       "mentions_credits_tokens",
       "agent_keep"
     ]
+  },
+  "998c8127eb89175d": {
+    "title": "qwen3.5-397b Free API / Developer Tier",
+    "url": "https://freellm.net/models/adaption-labs/qwen3-5-397b",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T11:30:13.721548+00:00",
+    "first_alerted_at": "2027-01-02T11:31:03.665201+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Adaption Labs: 1,000+ free API credits, Qwen 3.5 397B",
+    "why": "You get roughly $1,000 of non-expiring credit on a 131K-context multimodal model you can call from code with the OpenAI SDK, no card needed.",
+    "action": "Sign up at Adaption Labs and create an API key (no card or phone verification). Set `ADAPTION_API_KEY` in your environment. Point the OpenAI SDK at base URL `https://api.prod.adaptionlabs.ai/api/v1` and use model id `qwen3.5-397b`. Stay under the free-tier limits of 25 RPM and 250,000 TPM.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "1,000+ free credits (1 credit = $1), nev",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_keep"
+    ]
+  },
+  "b07279a174b6872d": {
+    "title": "Claude Pricing 2027: Plans, API Costs, Claude Code, Bedrock - Fello AI",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DbDN4X0xqeWxDUUZFU1k2cW1NcnhMZUUyaUNzR3VMYlV3Um1Pb2hLb2xMT0NTRE9kTk1YdDIwbnZ4SHZrZnBrcnBOSQ?oc=5",
+    "source": "google_news",
+    "provider": "Anthropic",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T09:58:13+00:00",
+    "first_alerted_at": "2027-01-02T11:31:03.691238+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_api_endpoints",
+      "agent_reject"
+    ]
+  },
+  "acec303610017958": {
+    "title": "prime-intellect/intellect-4:free Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/prime-intellect-intellect-4",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T11:30:13.719118+00:00",
+    "first_alerted_at": "2027-01-02T11:31:03.718036+00:00",
+    "route": "now",
+    "sent_at": "2027-01-02T11:31:03.718036+00:00",
+    "verified": true,
+    "headline": "Kilo Code: free API key for INTELLECT-4, ~200 req/hr",
+    "why": "You get a no-card OpenAI-compatible key to a 284B open-weights reasoning model with a 1M context, usable straight from Cursor, Claude Code or the OpenAI SDK.",
+    "action": "Sign up at kilo.ai with GitHub login (no credit card). Open API Keys and generate a key. Point your client at base URL `https://api.kilo.ai/api/gateway` with model `prime-intellect/intellect-4:free`. Store the key as `KILO_CODE_API_KEY`.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, ~200 req/hr, 1M context",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "926a627429334553": {
+    "title": "upstage/solar-mini-4-5-free Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/upstage-solar-mini-4-5-free",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T11:30:13.719173+00:00",
+    "first_alerted_at": "2027-01-02T11:31:03.743760+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Kilo Code: free Upstage Solar Mini 4.5 API, 524K context",
+    "why": "A 524K-context reasoning model with tool calling on a free OpenAI-compatible endpoint, no card needed, is directly callable from your code.",
+    "action": "Sign up at kilo.ai with GitHub login (no credit card). Open API Keys and generate a key. Point your OpenAI client at base URL `https://api.kilo.ai/api/gateway` with model `upstage/solar-mini-4-5-free`. Expect roughly 200 requests per hour on the free tier.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, ~200 req/hr, 524K context",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "5aa6f6f70dce47f9": {
+    "title": "recursive/flint-v1.1:free Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/recursive-flint-v1-1",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T11:30:13.719226+00:00",
+    "first_alerted_at": "2027-01-02T11:31:03.769010+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Kilo Code: free API for Recursive Flint 1.1, ~200 req/hr",
+    "why": "It is a no-card OpenAI-compatible endpoint with a 262K context coding model you can drop straight into Cline, Cursor or Claude Code.",
+    "action": "Sign up at kilo.ai with GitHub login (no credit card). Generate an API key in the API Keys section. Point your OpenAI client at base URL `https://api.kilo.ai/api/gateway` with model `recursive/flint-v1.1:free` and your key in `KILO_CODE_API_KEY`.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, ~200 req/hr, 262K context",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
