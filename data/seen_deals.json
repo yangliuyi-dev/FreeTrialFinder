@@ -30818,5 +30818,29 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "7565dac07dd71b64": {
+    "title": "Show HN: Web Crawl Platformer Game",
+    "url": "https://news.ycombinator.com/item?id=51157008",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T06:24:27+00:00",
+    "first_alerted_at": "2027-01-02T06:38:43.824737+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
