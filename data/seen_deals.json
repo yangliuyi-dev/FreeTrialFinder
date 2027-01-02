@@ -31113,5 +31113,53 @@
       "mentions_api_endpoints",
       "agent_keep"
     ]
+  },
+  "2b2b371755ed96bf": {
+    "title": "scaledown/toolcall:free Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/scaledown-toolcall",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T12:01:55.674657+00:00",
+    "first_alerted_at": "2027-01-02T12:02:49.127943+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Kilo Code: free ScaleDown Toolcall API, 1M context, ~200 req/hr",
+    "why": "A free, OpenAI-compatible endpoint with a 1M-token window and 900K output that you can drop into Cursor, OpenCode or Claude Code for deterministic tool calling.",
+    "action": "Sign up at kilo.ai with GitHub login; no credit card is needed. Generate a key under API Keys. Point your OpenAI client at base URL `https://api.kilo.ai/api/gateway` with model `scaledown/toolcall:free`. Send tool definitions in every request, since the model only emits tool calls.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free tier: $0 per 1M tokens, ~200 req/hr",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
+  },
+  "c563fd40492beb73": {
+    "title": "reflection/beam-contributor Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/reflection-beam-contributor",
+    "source": "github_curated",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T12:01:55.674685+00:00",
+    "first_alerted_at": "2027-01-02T12:02:49.145023+00:00",
+    "route": "digest",
+    "sent_at": null,
+    "verified": true,
+    "headline": "Kilo Code: free API for Reflection Beam 1.0, ~200 req/hr",
+    "why": "It is a no-card free tier on a 1M-context reasoning model you can call from code through an OpenAI-compatible endpoint.",
+    "action": "Sign up at kilo.ai with GitHub login (no credit card). Generate a key under API Keys. Point your client at base URL `https://api.kilo.ai/api/gateway` with model `reflection/beam-contributor` and your key in `KILO_CODE_API_KEY`.",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": "Free API tier, ~200 req/hr, 1M context /",
+    "reasons": [
+      "mentions_general_ai",
+      "mentions_api_endpoints",
+      "agent_keep"
+    ]
   }
 }
