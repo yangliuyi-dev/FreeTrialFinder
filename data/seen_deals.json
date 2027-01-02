@@ -30842,5 +30842,30 @@
       "mentions_credits_tokens",
       "agent_reject"
     ]
+  },
+  "7eeda99e831ad735": {
+    "title": "You can't handle the reasoning Error reasoning_extraction",
+    "url": "https://news.ycombinator.com/item?id=51158277",
+    "source": "hacker_news",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T09:49:26+00:00",
+    "first_alerted_at": "2027-01-02T10:08:25.393207+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_anthropic",
+      "mentions_api_endpoints",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
