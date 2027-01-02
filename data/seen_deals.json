@@ -30794,5 +30794,29 @@
       "has_promo_code",
       "agent_reject"
     ]
+  },
+  "6aa87f2854165a99": {
+    "title": "DeepSeek Model Sets OpenRouter Record With 100 Trillion Weekly Tokens - Dataconomy",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR01tTW9NY0N2OVp4Q19WR0N1dVNNbzhkR0ZuNnhlVE9NbGdmNnNjc3N3S2pub3kwaGVTSXhIOElYT3JNM3UtazdNT3M3ekR4ZlBRQmVvTUI3SWREUVJETFJfUGNSclRZMjV1WUhZdVVxUnV0T3BrZ19rVV9WNG1jZ3dUVkxrYzdra3Q1TUVzcVl5VDZx?oc=5",
+    "source": "google_news",
+    "provider": "OpenRouter",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-01T08:00:00+00:00",
+    "first_alerted_at": "2027-01-02T01:48:45.314828+00:00",
+    "route": "drop",
+    "sent_at": null,
+    "verified": false,
+    "headline": "",
+    "why": "",
+    "action": "",
+    "expires": "",
+    "promo_code": null,
+    "estimated_value": null,
+    "reasons": [
+      "mentions_openrouter",
+      "mentions_credits_tokens",
+      "agent_reject"
+    ]
   }
 }
